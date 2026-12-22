@@ -72,7 +72,7 @@
       <line x1="22" y1="31.5" x2="30" y2="31.5"/>
     </g>
 
-    <!-- 5. Server Database Cylinder -->
+    <!-- 5. Database Cylinder -->
     <g id="ic-db" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <ellipse cx="20" cy="9" rx="13" ry="4.5"/>
       <path d="M 7 9 V 31 C 7 33.5 12.8 35.5 20 35.5 C 27.2 35.5 33 33.5 33 31 V 9"/>
@@ -80,7 +80,17 @@
       <path d="M 7 24 C 7 26.5 12.8 28.5 20 28.5 C 27.2 28.5 33 26.5 33 24"/>
     </g>
 
-    <!-- 6. Website Browser </> -->
+    <!-- 6. Database Table / Schema -->
+    <g id="ic-sql" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="6" width="32" height="28" rx="3"/>
+      <line x1="4" y1="14" x2="36" y2="14"/>
+      <line x1="4" y1="21" x2="36" y2="21"/>
+      <line x1="4" y1="28" x2="36" y2="28"/>
+      <line x1="15" y1="14" x2="15" y2="34"/>
+      <line x1="26" y1="14" x2="26" y2="34"/>
+    </g>
+
+    <!-- 7. Website Browser </> -->
     <g id="ic-web" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <rect x="3" y="6" width="34" height="28" rx="4"/>
       <line x1="3" y1="13" x2="37" y2="13"/>
@@ -89,7 +99,7 @@
       <line x1="22" y1="18" x2="18" y2="30"/>
     </g>
 
-    <!-- 7. Web Globe / Network -->
+    <!-- 8. Web Globe / Network -->
     <g id="ic-globe" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
       <circle cx="20" cy="20" r="14"/>
       <ellipse cx="20" cy="20" rx="6.5" ry="14"/>
@@ -98,12 +108,12 @@
       <path d="M 9 27.5 Q 20 24.5 31 27.5"/>
     </g>
 
-    <!-- 8. PWM / Digital Clock Signal -->
+    <!-- 9. PWM / Digital Clock Signal -->
     <g id="ic-pwm" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="2,28 8,28 8,12 16,12 16,28 24,28 24,12 32,12 32,28 38,28"/>
     </g>
 
-    <!-- 9. PCB Copper Traces & Vias -->
+    <!-- 10. PCB Copper Traces & Vias -->
     <g id="ic-pcb" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="7" cy="10" r="3"/>
       <circle cx="33" cy="30" r="3"/>
@@ -112,11 +122,6 @@
       <polyline points="10,10 18,10 24,18 24,30 30,30"/>
       <polyline points="20,14 25,10 30,10"/>
       <polyline points="10,30 16,30 19,25"/>
-    </g>
-
-    <!-- 10. Resistor Electronic Symbol -->
-    <g id="ic-resistor" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="2,20 8,20 11,13 15,27 19,13 23,27 27,13 30,20 38,20"/>
     </g>
 
     <!-- 11. Hardware Sensor Module -->
@@ -156,368 +161,368 @@
     <rect width="1200" height="660" fill="url(#bgGrad)"/>
     <rect width="1200" height="660" fill="url(#grid)"/>
 
-    <!-- DENSE ANIMATED MOVING ICON BACKGROUND (MICROCONTROLLER + SERVER + WEBSITE) -->
+    <!-- DENSE ANIMATED MOVING ICON BACKGROUND (MICROCONTROLLER + SERVER + DATABASE + WEBSITE) -->
     
     <g class="scroll-left-1">
       <g>
-        <use href="#ic-dip" color="#34d399" opacity="0.39" transform="translate(29.0, 8.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-resistor" color="#f59e0b" opacity="0.22" transform="translate(104.3, 3.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-web" color="#6ee7b7" opacity="0.28" transform="translate(203.6, 20.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-pcb" color="#34d399" opacity="0.33" transform="translate(302.9, 15.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-pwm" color="#f59e0b" opacity="0.39" transform="translate(402.2, 10.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-globe" color="#34d399" opacity="0.39" transform="translate(29.0, 8.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-sensor" color="#f59e0b" opacity="0.22" transform="translate(104.3, 3.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-db" color="#6ee7b7" opacity="0.28" transform="translate(203.6, 20.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-sql" color="#34d399" opacity="0.33" transform="translate(302.9, 15.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-dip" color="#f59e0b" opacity="0.39" transform="translate(402.2, 10.0) rotate(11) scale(0.76)"/>
         <use href="#ic-mcu" color="#6ee7b7" opacity="0.22" transform="translate(477.5, 5.0) rotate(0) scale(0.96)"/>
-        <use href="#ic-board" color="#34d399" opacity="0.28" transform="translate(576.8, 22.0) rotate(-11) scale(1.16)"/>
-        <use href="#ic-globe" color="#f59e0b" opacity="0.33" transform="translate(676.2, 17.0) rotate(18) scale(0.86)"/>
-        <use href="#ic-sensor" color="#6ee7b7" opacity="0.39" transform="translate(751.5, 12.0) rotate(7) scale(1.06)"/>
+        <use href="#ic-web" color="#34d399" opacity="0.28" transform="translate(576.8, 22.0) rotate(-11) scale(1.16)"/>
+        <use href="#ic-pcb" color="#f59e0b" opacity="0.33" transform="translate(676.2, 17.0) rotate(18) scale(0.86)"/>
+        <use href="#ic-pwm" color="#6ee7b7" opacity="0.39" transform="translate(751.5, 12.0) rotate(7) scale(1.06)"/>
         <use href="#ic-server" color="#34d399" opacity="0.22" transform="translate(850.8, 7.0) rotate(-4) scale(0.76)"/>
-        <use href="#ic-db" color="#f59e0b" opacity="0.28" transform="translate(950.1, 24.0) rotate(-15) scale(0.96)"/>
-        <use href="#ic-dip" color="#6ee7b7" opacity="0.33" transform="translate(1025.4, 19.0) rotate(14) scale(1.16)"/>
-        <use href="#ic-resistor" color="#34d399" opacity="0.39" transform="translate(1124.7, 14.0) rotate(3) scale(0.86)"/>
+        <use href="#ic-board" color="#f59e0b" opacity="0.28" transform="translate(950.1, 24.0) rotate(-15) scale(0.96)"/>
+        <use href="#ic-globe" color="#6ee7b7" opacity="0.33" transform="translate(1025.4, 19.0) rotate(14) scale(1.16)"/>
+        <use href="#ic-sensor" color="#34d399" opacity="0.39" transform="translate(1124.7, 14.0) rotate(3) scale(0.86)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-dip" color="#34d399" opacity="0.39" transform="translate(29.0, 8.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-resistor" color="#f59e0b" opacity="0.22" transform="translate(104.3, 3.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-web" color="#6ee7b7" opacity="0.28" transform="translate(203.6, 20.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-pcb" color="#34d399" opacity="0.33" transform="translate(302.9, 15.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-pwm" color="#f59e0b" opacity="0.39" transform="translate(402.2, 10.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-globe" color="#34d399" opacity="0.39" transform="translate(29.0, 8.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-sensor" color="#f59e0b" opacity="0.22" transform="translate(104.3, 3.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-db" color="#6ee7b7" opacity="0.28" transform="translate(203.6, 20.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-sql" color="#34d399" opacity="0.33" transform="translate(302.9, 15.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-dip" color="#f59e0b" opacity="0.39" transform="translate(402.2, 10.0) rotate(11) scale(0.76)"/>
         <use href="#ic-mcu" color="#6ee7b7" opacity="0.22" transform="translate(477.5, 5.0) rotate(0) scale(0.96)"/>
-        <use href="#ic-board" color="#34d399" opacity="0.28" transform="translate(576.8, 22.0) rotate(-11) scale(1.16)"/>
-        <use href="#ic-globe" color="#f59e0b" opacity="0.33" transform="translate(676.2, 17.0) rotate(18) scale(0.86)"/>
-        <use href="#ic-sensor" color="#6ee7b7" opacity="0.39" transform="translate(751.5, 12.0) rotate(7) scale(1.06)"/>
+        <use href="#ic-web" color="#34d399" opacity="0.28" transform="translate(576.8, 22.0) rotate(-11) scale(1.16)"/>
+        <use href="#ic-pcb" color="#f59e0b" opacity="0.33" transform="translate(676.2, 17.0) rotate(18) scale(0.86)"/>
+        <use href="#ic-pwm" color="#6ee7b7" opacity="0.39" transform="translate(751.5, 12.0) rotate(7) scale(1.06)"/>
         <use href="#ic-server" color="#34d399" opacity="0.22" transform="translate(850.8, 7.0) rotate(-4) scale(0.76)"/>
-        <use href="#ic-db" color="#f59e0b" opacity="0.28" transform="translate(950.1, 24.0) rotate(-15) scale(0.96)"/>
-        <use href="#ic-dip" color="#6ee7b7" opacity="0.33" transform="translate(1025.4, 19.0) rotate(14) scale(1.16)"/>
-        <use href="#ic-resistor" color="#34d399" opacity="0.39" transform="translate(1124.7, 14.0) rotate(3) scale(0.86)"/>
+        <use href="#ic-board" color="#f59e0b" opacity="0.28" transform="translate(950.1, 24.0) rotate(-15) scale(0.96)"/>
+        <use href="#ic-globe" color="#6ee7b7" opacity="0.33" transform="translate(1025.4, 19.0) rotate(14) scale(1.16)"/>
+        <use href="#ic-sensor" color="#34d399" opacity="0.39" transform="translate(1124.7, 14.0) rotate(3) scale(0.86)"/>
       </g>
     </g>
 
     <g class="scroll-right-2">
       <g>
-        <use href="#ic-board" color="#10b981" opacity="0.22" transform="translate(24.0, 73.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-globe" color="#00e5ff" opacity="0.28" transform="translate(123.3, 68.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-sensor" color="#22d3ee" opacity="0.33" transform="translate(198.6, 85.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-web" color="#10b981" opacity="0.22" transform="translate(24.0, 73.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-pcb" color="#00e5ff" opacity="0.28" transform="translate(123.3, 68.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-pwm" color="#22d3ee" opacity="0.33" transform="translate(198.6, 85.0) rotate(4) scale(1.16)"/>
         <use href="#ic-server" color="#10b981" opacity="0.39" transform="translate(297.9, 80.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-db" color="#00e5ff" opacity="0.22" transform="translate(397.2, 75.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-dip" color="#22d3ee" opacity="0.28" transform="translate(472.5, 70.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-resistor" color="#10b981" opacity="0.33" transform="translate(571.8, 87.0) rotate(0) scale(0.96)"/>
-        <use href="#ic-web" color="#00e5ff" opacity="0.39" transform="translate(671.2, 82.0) rotate(-11) scale(1.16)"/>
-        <use href="#ic-pcb" color="#22d3ee" opacity="0.22" transform="translate(770.5, 77.0) rotate(18) scale(0.86)"/>
-        <use href="#ic-pwm" color="#10b981" opacity="0.28" transform="translate(845.8, 72.0) rotate(7) scale(1.06)"/>
+        <use href="#ic-board" color="#00e5ff" opacity="0.22" transform="translate(397.2, 75.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-globe" color="#22d3ee" opacity="0.28" transform="translate(472.5, 70.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-sensor" color="#10b981" opacity="0.33" transform="translate(571.8, 87.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-db" color="#00e5ff" opacity="0.39" transform="translate(671.2, 82.0) rotate(-11) scale(1.16)"/>
+        <use href="#ic-sql" color="#22d3ee" opacity="0.22" transform="translate(770.5, 77.0) rotate(18) scale(0.86)"/>
+        <use href="#ic-dip" color="#10b981" opacity="0.28" transform="translate(845.8, 72.0) rotate(7) scale(1.06)"/>
         <use href="#ic-mcu" color="#00e5ff" opacity="0.33" transform="translate(945.1, 67.0) rotate(-4) scale(0.76)"/>
-        <use href="#ic-board" color="#22d3ee" opacity="0.39" transform="translate(1044.4, 84.0) rotate(-15) scale(0.96)"/>
-        <use href="#ic-globe" color="#10b981" opacity="0.22" transform="translate(1119.7, 79.0) rotate(14) scale(1.16)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.39" transform="translate(1044.4, 84.0) rotate(-15) scale(0.96)"/>
+        <use href="#ic-pcb" color="#10b981" opacity="0.22" transform="translate(1119.7, 79.0) rotate(14) scale(1.16)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-board" color="#10b981" opacity="0.22" transform="translate(24.0, 73.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-globe" color="#00e5ff" opacity="0.28" transform="translate(123.3, 68.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-sensor" color="#22d3ee" opacity="0.33" transform="translate(198.6, 85.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-web" color="#10b981" opacity="0.22" transform="translate(24.0, 73.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-pcb" color="#00e5ff" opacity="0.28" transform="translate(123.3, 68.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-pwm" color="#22d3ee" opacity="0.33" transform="translate(198.6, 85.0) rotate(4) scale(1.16)"/>
         <use href="#ic-server" color="#10b981" opacity="0.39" transform="translate(297.9, 80.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-db" color="#00e5ff" opacity="0.22" transform="translate(397.2, 75.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-dip" color="#22d3ee" opacity="0.28" transform="translate(472.5, 70.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-resistor" color="#10b981" opacity="0.33" transform="translate(571.8, 87.0) rotate(0) scale(0.96)"/>
-        <use href="#ic-web" color="#00e5ff" opacity="0.39" transform="translate(671.2, 82.0) rotate(-11) scale(1.16)"/>
-        <use href="#ic-pcb" color="#22d3ee" opacity="0.22" transform="translate(770.5, 77.0) rotate(18) scale(0.86)"/>
-        <use href="#ic-pwm" color="#10b981" opacity="0.28" transform="translate(845.8, 72.0) rotate(7) scale(1.06)"/>
+        <use href="#ic-board" color="#00e5ff" opacity="0.22" transform="translate(397.2, 75.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-globe" color="#22d3ee" opacity="0.28" transform="translate(472.5, 70.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-sensor" color="#10b981" opacity="0.33" transform="translate(571.8, 87.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-db" color="#00e5ff" opacity="0.39" transform="translate(671.2, 82.0) rotate(-11) scale(1.16)"/>
+        <use href="#ic-sql" color="#22d3ee" opacity="0.22" transform="translate(770.5, 77.0) rotate(18) scale(0.86)"/>
+        <use href="#ic-dip" color="#10b981" opacity="0.28" transform="translate(845.8, 72.0) rotate(7) scale(1.06)"/>
         <use href="#ic-mcu" color="#00e5ff" opacity="0.33" transform="translate(945.1, 67.0) rotate(-4) scale(0.76)"/>
-        <use href="#ic-board" color="#22d3ee" opacity="0.39" transform="translate(1044.4, 84.0) rotate(-15) scale(0.96)"/>
-        <use href="#ic-globe" color="#10b981" opacity="0.22" transform="translate(1119.7, 79.0) rotate(14) scale(1.16)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.39" transform="translate(1044.4, 84.0) rotate(-15) scale(0.96)"/>
+        <use href="#ic-pcb" color="#10b981" opacity="0.22" transform="translate(1119.7, 79.0) rotate(14) scale(1.16)"/>
       </g>
     </g>
 
     <g class="scroll-left-3">
       <g>
-        <use href="#ic-resistor" color="#6ee7b7" opacity="0.28" transform="translate(19.0, 138.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-web" color="#34d399" opacity="0.33" transform="translate(118.3, 133.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-pcb" color="#f59e0b" opacity="0.39" transform="translate(217.6, 150.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-pwm" color="#6ee7b7" opacity="0.22" transform="translate(292.9, 145.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-sensor" color="#6ee7b7" opacity="0.28" transform="translate(19.0, 138.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-db" color="#34d399" opacity="0.33" transform="translate(118.3, 133.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-sql" color="#f59e0b" opacity="0.39" transform="translate(217.6, 150.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-dip" color="#6ee7b7" opacity="0.22" transform="translate(292.9, 145.0) rotate(4) scale(1.16)"/>
         <use href="#ic-mcu" color="#34d399" opacity="0.28" transform="translate(392.2, 140.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-board" color="#f59e0b" opacity="0.33" transform="translate(491.5, 135.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-globe" color="#6ee7b7" opacity="0.39" transform="translate(566.8, 152.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-sensor" color="#34d399" opacity="0.22" transform="translate(666.2, 147.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-web" color="#f59e0b" opacity="0.33" transform="translate(491.5, 135.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-pcb" color="#6ee7b7" opacity="0.39" transform="translate(566.8, 152.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-pwm" color="#34d399" opacity="0.22" transform="translate(666.2, 147.0) rotate(0) scale(0.96)"/>
         <use href="#ic-server" color="#f59e0b" opacity="0.28" transform="translate(765.5, 142.0) rotate(-11) scale(1.16)"/>
-        <use href="#ic-db" color="#6ee7b7" opacity="0.33" transform="translate(840.8, 137.0) rotate(18) scale(0.86)"/>
-        <use href="#ic-dip" color="#34d399" opacity="0.39" transform="translate(940.1, 132.0) rotate(7) scale(1.06)"/>
-        <use href="#ic-resistor" color="#f59e0b" opacity="0.22" transform="translate(1039.4, 149.0) rotate(-4) scale(0.76)"/>
-        <use href="#ic-web" color="#6ee7b7" opacity="0.28" transform="translate(1138.7, 144.0) rotate(-15) scale(0.96)"/>
+        <use href="#ic-board" color="#6ee7b7" opacity="0.33" transform="translate(840.8, 137.0) rotate(18) scale(0.86)"/>
+        <use href="#ic-globe" color="#34d399" opacity="0.39" transform="translate(940.1, 132.0) rotate(7) scale(1.06)"/>
+        <use href="#ic-sensor" color="#f59e0b" opacity="0.22" transform="translate(1039.4, 149.0) rotate(-4) scale(0.76)"/>
+        <use href="#ic-db" color="#6ee7b7" opacity="0.28" transform="translate(1138.7, 144.0) rotate(-15) scale(0.96)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-resistor" color="#6ee7b7" opacity="0.28" transform="translate(19.0, 138.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-web" color="#34d399" opacity="0.33" transform="translate(118.3, 133.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-pcb" color="#f59e0b" opacity="0.39" transform="translate(217.6, 150.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-pwm" color="#6ee7b7" opacity="0.22" transform="translate(292.9, 145.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-sensor" color="#6ee7b7" opacity="0.28" transform="translate(19.0, 138.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-db" color="#34d399" opacity="0.33" transform="translate(118.3, 133.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-sql" color="#f59e0b" opacity="0.39" transform="translate(217.6, 150.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-dip" color="#6ee7b7" opacity="0.22" transform="translate(292.9, 145.0) rotate(4) scale(1.16)"/>
         <use href="#ic-mcu" color="#34d399" opacity="0.28" transform="translate(392.2, 140.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-board" color="#f59e0b" opacity="0.33" transform="translate(491.5, 135.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-globe" color="#6ee7b7" opacity="0.39" transform="translate(566.8, 152.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-sensor" color="#34d399" opacity="0.22" transform="translate(666.2, 147.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-web" color="#f59e0b" opacity="0.33" transform="translate(491.5, 135.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-pcb" color="#6ee7b7" opacity="0.39" transform="translate(566.8, 152.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-pwm" color="#34d399" opacity="0.22" transform="translate(666.2, 147.0) rotate(0) scale(0.96)"/>
         <use href="#ic-server" color="#f59e0b" opacity="0.28" transform="translate(765.5, 142.0) rotate(-11) scale(1.16)"/>
-        <use href="#ic-db" color="#6ee7b7" opacity="0.33" transform="translate(840.8, 137.0) rotate(18) scale(0.86)"/>
-        <use href="#ic-dip" color="#34d399" opacity="0.39" transform="translate(940.1, 132.0) rotate(7) scale(1.06)"/>
-        <use href="#ic-resistor" color="#f59e0b" opacity="0.22" transform="translate(1039.4, 149.0) rotate(-4) scale(0.76)"/>
-        <use href="#ic-web" color="#6ee7b7" opacity="0.28" transform="translate(1138.7, 144.0) rotate(-15) scale(0.96)"/>
+        <use href="#ic-board" color="#6ee7b7" opacity="0.33" transform="translate(840.8, 137.0) rotate(18) scale(0.86)"/>
+        <use href="#ic-globe" color="#34d399" opacity="0.39" transform="translate(940.1, 132.0) rotate(7) scale(1.06)"/>
+        <use href="#ic-sensor" color="#f59e0b" opacity="0.22" transform="translate(1039.4, 149.0) rotate(-4) scale(0.76)"/>
+        <use href="#ic-db" color="#6ee7b7" opacity="0.28" transform="translate(1138.7, 144.0) rotate(-15) scale(0.96)"/>
       </g>
     </g>
 
     <g class="scroll-right-1">
       <g>
-        <use href="#ic-globe" color="#22d3ee" opacity="0.33" transform="translate(14.0, 203.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-sensor" color="#10b981" opacity="0.39" transform="translate(113.3, 198.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-pcb" color="#22d3ee" opacity="0.33" transform="translate(14.0, 203.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-pwm" color="#10b981" opacity="0.39" transform="translate(113.3, 198.0) rotate(-3) scale(1.06)"/>
         <use href="#ic-server" color="#00e5ff" opacity="0.22" transform="translate(212.6, 215.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-db" color="#22d3ee" opacity="0.28" transform="translate(287.9, 210.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-dip" color="#10b981" opacity="0.33" transform="translate(387.2, 205.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-resistor" color="#00e5ff" opacity="0.39" transform="translate(486.5, 200.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-web" color="#22d3ee" opacity="0.22" transform="translate(585.8, 195.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-pcb" color="#10b981" opacity="0.28" transform="translate(661.2, 212.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-pwm" color="#00e5ff" opacity="0.33" transform="translate(760.5, 207.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-board" color="#22d3ee" opacity="0.28" transform="translate(287.9, 210.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-globe" color="#10b981" opacity="0.33" transform="translate(387.2, 205.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-sensor" color="#00e5ff" opacity="0.39" transform="translate(486.5, 200.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-db" color="#22d3ee" opacity="0.22" transform="translate(585.8, 195.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-sql" color="#10b981" opacity="0.28" transform="translate(661.2, 212.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-dip" color="#00e5ff" opacity="0.33" transform="translate(760.5, 207.0) rotate(0) scale(0.96)"/>
         <use href="#ic-mcu" color="#22d3ee" opacity="0.39" transform="translate(859.8, 202.0) rotate(-11) scale(1.16)"/>
-        <use href="#ic-board" color="#10b981" opacity="0.22" transform="translate(935.1, 197.0) rotate(18) scale(0.86)"/>
-        <use href="#ic-globe" color="#00e5ff" opacity="0.28" transform="translate(1034.4, 214.0) rotate(7) scale(1.06)"/>
-        <use href="#ic-sensor" color="#22d3ee" opacity="0.33" transform="translate(1133.7, 209.0) rotate(-4) scale(0.76)"/>
+        <use href="#ic-web" color="#10b981" opacity="0.22" transform="translate(935.1, 197.0) rotate(18) scale(0.86)"/>
+        <use href="#ic-pcb" color="#00e5ff" opacity="0.28" transform="translate(1034.4, 214.0) rotate(7) scale(1.06)"/>
+        <use href="#ic-pwm" color="#22d3ee" opacity="0.33" transform="translate(1133.7, 209.0) rotate(-4) scale(0.76)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-globe" color="#22d3ee" opacity="0.33" transform="translate(14.0, 203.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-sensor" color="#10b981" opacity="0.39" transform="translate(113.3, 198.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-pcb" color="#22d3ee" opacity="0.33" transform="translate(14.0, 203.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-pwm" color="#10b981" opacity="0.39" transform="translate(113.3, 198.0) rotate(-3) scale(1.06)"/>
         <use href="#ic-server" color="#00e5ff" opacity="0.22" transform="translate(212.6, 215.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-db" color="#22d3ee" opacity="0.28" transform="translate(287.9, 210.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-dip" color="#10b981" opacity="0.33" transform="translate(387.2, 205.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-resistor" color="#00e5ff" opacity="0.39" transform="translate(486.5, 200.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-web" color="#22d3ee" opacity="0.22" transform="translate(585.8, 195.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-pcb" color="#10b981" opacity="0.28" transform="translate(661.2, 212.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-pwm" color="#00e5ff" opacity="0.33" transform="translate(760.5, 207.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-board" color="#22d3ee" opacity="0.28" transform="translate(287.9, 210.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-globe" color="#10b981" opacity="0.33" transform="translate(387.2, 205.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-sensor" color="#00e5ff" opacity="0.39" transform="translate(486.5, 200.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-db" color="#22d3ee" opacity="0.22" transform="translate(585.8, 195.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-sql" color="#10b981" opacity="0.28" transform="translate(661.2, 212.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-dip" color="#00e5ff" opacity="0.33" transform="translate(760.5, 207.0) rotate(0) scale(0.96)"/>
         <use href="#ic-mcu" color="#22d3ee" opacity="0.39" transform="translate(859.8, 202.0) rotate(-11) scale(1.16)"/>
-        <use href="#ic-board" color="#10b981" opacity="0.22" transform="translate(935.1, 197.0) rotate(18) scale(0.86)"/>
-        <use href="#ic-globe" color="#00e5ff" opacity="0.28" transform="translate(1034.4, 214.0) rotate(7) scale(1.06)"/>
-        <use href="#ic-sensor" color="#22d3ee" opacity="0.33" transform="translate(1133.7, 209.0) rotate(-4) scale(0.76)"/>
+        <use href="#ic-web" color="#10b981" opacity="0.22" transform="translate(935.1, 197.0) rotate(18) scale(0.86)"/>
+        <use href="#ic-pcb" color="#00e5ff" opacity="0.28" transform="translate(1034.4, 214.0) rotate(7) scale(1.06)"/>
+        <use href="#ic-pwm" color="#22d3ee" opacity="0.33" transform="translate(1133.7, 209.0) rotate(-4) scale(0.76)"/>
       </g>
     </g>
 
     <g class="scroll-left-2">
       <g>
-        <use href="#ic-web" color="#f59e0b" opacity="0.39" transform="translate(33.0, 268.0) rotate(19) scale(1.16)"/>
-        <use href="#ic-pcb" color="#6ee7b7" opacity="0.22" transform="translate(108.3, 263.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-pwm" color="#34d399" opacity="0.28" transform="translate(207.6, 280.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-db" color="#f59e0b" opacity="0.39" transform="translate(33.0, 268.0) rotate(19) scale(1.16)"/>
+        <use href="#ic-sql" color="#6ee7b7" opacity="0.22" transform="translate(108.3, 263.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-dip" color="#34d399" opacity="0.28" transform="translate(207.6, 280.0) rotate(-3) scale(1.06)"/>
         <use href="#ic-mcu" color="#f59e0b" opacity="0.33" transform="translate(306.9, 275.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-board" color="#6ee7b7" opacity="0.39" transform="translate(382.2, 270.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-globe" color="#34d399" opacity="0.22" transform="translate(481.5, 265.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-sensor" color="#f59e0b" opacity="0.28" transform="translate(580.8, 260.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-web" color="#6ee7b7" opacity="0.39" transform="translate(382.2, 270.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-pcb" color="#34d399" opacity="0.22" transform="translate(481.5, 265.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-pwm" color="#f59e0b" opacity="0.28" transform="translate(580.8, 260.0) rotate(-7) scale(0.86)"/>
         <use href="#ic-server" color="#6ee7b7" opacity="0.33" transform="translate(656.2, 277.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-db" color="#34d399" opacity="0.39" transform="translate(755.5, 272.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-dip" color="#f59e0b" opacity="0.22" transform="translate(854.8, 267.0) rotate(0) scale(0.96)"/>
-        <use href="#ic-resistor" color="#6ee7b7" opacity="0.28" transform="translate(954.1, 262.0) rotate(-11) scale(1.16)"/>
-        <use href="#ic-web" color="#34d399" opacity="0.33" transform="translate(1029.4, 279.0) rotate(18) scale(0.86)"/>
-        <use href="#ic-pcb" color="#f59e0b" opacity="0.39" transform="translate(1128.7, 274.0) rotate(7) scale(1.06)"/>
+        <use href="#ic-board" color="#34d399" opacity="0.39" transform="translate(755.5, 272.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-globe" color="#f59e0b" opacity="0.22" transform="translate(854.8, 267.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-sensor" color="#6ee7b7" opacity="0.28" transform="translate(954.1, 262.0) rotate(-11) scale(1.16)"/>
+        <use href="#ic-db" color="#34d399" opacity="0.33" transform="translate(1029.4, 279.0) rotate(18) scale(0.86)"/>
+        <use href="#ic-sql" color="#f59e0b" opacity="0.39" transform="translate(1128.7, 274.0) rotate(7) scale(1.06)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-web" color="#f59e0b" opacity="0.39" transform="translate(33.0, 268.0) rotate(19) scale(1.16)"/>
-        <use href="#ic-pcb" color="#6ee7b7" opacity="0.22" transform="translate(108.3, 263.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-pwm" color="#34d399" opacity="0.28" transform="translate(207.6, 280.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-db" color="#f59e0b" opacity="0.39" transform="translate(33.0, 268.0) rotate(19) scale(1.16)"/>
+        <use href="#ic-sql" color="#6ee7b7" opacity="0.22" transform="translate(108.3, 263.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-dip" color="#34d399" opacity="0.28" transform="translate(207.6, 280.0) rotate(-3) scale(1.06)"/>
         <use href="#ic-mcu" color="#f59e0b" opacity="0.33" transform="translate(306.9, 275.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-board" color="#6ee7b7" opacity="0.39" transform="translate(382.2, 270.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-globe" color="#34d399" opacity="0.22" transform="translate(481.5, 265.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-sensor" color="#f59e0b" opacity="0.28" transform="translate(580.8, 260.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-web" color="#6ee7b7" opacity="0.39" transform="translate(382.2, 270.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-pcb" color="#34d399" opacity="0.22" transform="translate(481.5, 265.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-pwm" color="#f59e0b" opacity="0.28" transform="translate(580.8, 260.0) rotate(-7) scale(0.86)"/>
         <use href="#ic-server" color="#6ee7b7" opacity="0.33" transform="translate(656.2, 277.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-db" color="#34d399" opacity="0.39" transform="translate(755.5, 272.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-dip" color="#f59e0b" opacity="0.22" transform="translate(854.8, 267.0) rotate(0) scale(0.96)"/>
-        <use href="#ic-resistor" color="#6ee7b7" opacity="0.28" transform="translate(954.1, 262.0) rotate(-11) scale(1.16)"/>
-        <use href="#ic-web" color="#34d399" opacity="0.33" transform="translate(1029.4, 279.0) rotate(18) scale(0.86)"/>
-        <use href="#ic-pcb" color="#f59e0b" opacity="0.39" transform="translate(1128.7, 274.0) rotate(7) scale(1.06)"/>
+        <use href="#ic-board" color="#34d399" opacity="0.39" transform="translate(755.5, 272.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-globe" color="#f59e0b" opacity="0.22" transform="translate(854.8, 267.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-sensor" color="#6ee7b7" opacity="0.28" transform="translate(954.1, 262.0) rotate(-11) scale(1.16)"/>
+        <use href="#ic-db" color="#34d399" opacity="0.33" transform="translate(1029.4, 279.0) rotate(18) scale(0.86)"/>
+        <use href="#ic-sql" color="#f59e0b" opacity="0.39" transform="translate(1128.7, 274.0) rotate(7) scale(1.06)"/>
       </g>
     </g>
 
     <g class="scroll-right-3">
       <g>
-        <use href="#ic-sensor" color="#00e5ff" opacity="0.22" transform="translate(28.0, 333.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-pwm" color="#00e5ff" opacity="0.22" transform="translate(28.0, 333.0) rotate(-10) scale(0.96)"/>
         <use href="#ic-server" color="#22d3ee" opacity="0.28" transform="translate(103.3, 328.0) rotate(19) scale(1.16)"/>
-        <use href="#ic-db" color="#10b981" opacity="0.33" transform="translate(202.6, 323.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-dip" color="#00e5ff" opacity="0.39" transform="translate(301.9, 340.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-resistor" color="#22d3ee" opacity="0.22" transform="translate(401.2, 335.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-web" color="#10b981" opacity="0.28" transform="translate(476.5, 330.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-pcb" color="#00e5ff" opacity="0.33" transform="translate(575.8, 325.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-pwm" color="#22d3ee" opacity="0.39" transform="translate(675.2, 342.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-board" color="#10b981" opacity="0.33" transform="translate(202.6, 323.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-globe" color="#00e5ff" opacity="0.39" transform="translate(301.9, 340.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-sensor" color="#22d3ee" opacity="0.22" transform="translate(401.2, 335.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-db" color="#10b981" opacity="0.28" transform="translate(476.5, 330.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-sql" color="#00e5ff" opacity="0.33" transform="translate(575.8, 325.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-dip" color="#22d3ee" opacity="0.39" transform="translate(675.2, 342.0) rotate(-7) scale(0.86)"/>
         <use href="#ic-mcu" color="#10b981" opacity="0.22" transform="translate(750.5, 337.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-board" color="#00e5ff" opacity="0.28" transform="translate(849.8, 332.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-globe" color="#22d3ee" opacity="0.33" transform="translate(949.1, 327.0) rotate(0) scale(0.96)"/>
-        <use href="#ic-sensor" color="#10b981" opacity="0.39" transform="translate(1048.4, 344.0) rotate(-11) scale(1.16)"/>
+        <use href="#ic-web" color="#00e5ff" opacity="0.28" transform="translate(849.8, 332.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-pcb" color="#22d3ee" opacity="0.33" transform="translate(949.1, 327.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-pwm" color="#10b981" opacity="0.39" transform="translate(1048.4, 344.0) rotate(-11) scale(1.16)"/>
         <use href="#ic-server" color="#00e5ff" opacity="0.22" transform="translate(1123.7, 339.0) rotate(18) scale(0.86)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-sensor" color="#00e5ff" opacity="0.22" transform="translate(28.0, 333.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-pwm" color="#00e5ff" opacity="0.22" transform="translate(28.0, 333.0) rotate(-10) scale(0.96)"/>
         <use href="#ic-server" color="#22d3ee" opacity="0.28" transform="translate(103.3, 328.0) rotate(19) scale(1.16)"/>
-        <use href="#ic-db" color="#10b981" opacity="0.33" transform="translate(202.6, 323.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-dip" color="#00e5ff" opacity="0.39" transform="translate(301.9, 340.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-resistor" color="#22d3ee" opacity="0.22" transform="translate(401.2, 335.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-web" color="#10b981" opacity="0.28" transform="translate(476.5, 330.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-pcb" color="#00e5ff" opacity="0.33" transform="translate(575.8, 325.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-pwm" color="#22d3ee" opacity="0.39" transform="translate(675.2, 342.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-board" color="#10b981" opacity="0.33" transform="translate(202.6, 323.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-globe" color="#00e5ff" opacity="0.39" transform="translate(301.9, 340.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-sensor" color="#22d3ee" opacity="0.22" transform="translate(401.2, 335.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-db" color="#10b981" opacity="0.28" transform="translate(476.5, 330.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-sql" color="#00e5ff" opacity="0.33" transform="translate(575.8, 325.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-dip" color="#22d3ee" opacity="0.39" transform="translate(675.2, 342.0) rotate(-7) scale(0.86)"/>
         <use href="#ic-mcu" color="#10b981" opacity="0.22" transform="translate(750.5, 337.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-board" color="#00e5ff" opacity="0.28" transform="translate(849.8, 332.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-globe" color="#22d3ee" opacity="0.33" transform="translate(949.1, 327.0) rotate(0) scale(0.96)"/>
-        <use href="#ic-sensor" color="#10b981" opacity="0.39" transform="translate(1048.4, 344.0) rotate(-11) scale(1.16)"/>
+        <use href="#ic-web" color="#00e5ff" opacity="0.28" transform="translate(849.8, 332.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-pcb" color="#22d3ee" opacity="0.33" transform="translate(949.1, 327.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-pwm" color="#10b981" opacity="0.39" transform="translate(1048.4, 344.0) rotate(-11) scale(1.16)"/>
         <use href="#ic-server" color="#00e5ff" opacity="0.22" transform="translate(1123.7, 339.0) rotate(18) scale(0.86)"/>
       </g>
     </g>
 
     <g class="scroll-left-1">
       <g>
-        <use href="#ic-pcb" color="#34d399" opacity="0.28" transform="translate(23.0, 398.0) rotate(1) scale(0.76)"/>
-        <use href="#ic-pwm" color="#f59e0b" opacity="0.33" transform="translate(122.3, 393.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-sql" color="#34d399" opacity="0.28" transform="translate(23.0, 398.0) rotate(1) scale(0.76)"/>
+        <use href="#ic-dip" color="#f59e0b" opacity="0.33" transform="translate(122.3, 393.0) rotate(-10) scale(0.96)"/>
         <use href="#ic-mcu" color="#6ee7b7" opacity="0.39" transform="translate(197.6, 388.0) rotate(19) scale(1.16)"/>
-        <use href="#ic-board" color="#34d399" opacity="0.22" transform="translate(296.9, 405.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-globe" color="#f59e0b" opacity="0.28" transform="translate(396.2, 400.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-sensor" color="#6ee7b7" opacity="0.33" transform="translate(471.5, 395.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-web" color="#34d399" opacity="0.22" transform="translate(296.9, 405.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-pcb" color="#f59e0b" opacity="0.28" transform="translate(396.2, 400.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-pwm" color="#6ee7b7" opacity="0.33" transform="translate(471.5, 395.0) rotate(-14) scale(0.76)"/>
         <use href="#ic-server" color="#34d399" opacity="0.39" transform="translate(570.8, 390.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-db" color="#f59e0b" opacity="0.22" transform="translate(670.2, 407.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-dip" color="#6ee7b7" opacity="0.28" transform="translate(769.5, 402.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-resistor" color="#34d399" opacity="0.33" transform="translate(844.8, 397.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-web" color="#f59e0b" opacity="0.39" transform="translate(944.1, 392.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-pcb" color="#6ee7b7" opacity="0.22" transform="translate(1043.4, 387.0) rotate(0) scale(0.96)"/>
-        <use href="#ic-pwm" color="#34d399" opacity="0.28" transform="translate(1118.7, 404.0) rotate(-11) scale(1.16)"/>
+        <use href="#ic-board" color="#f59e0b" opacity="0.22" transform="translate(670.2, 407.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-globe" color="#6ee7b7" opacity="0.28" transform="translate(769.5, 402.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-sensor" color="#34d399" opacity="0.33" transform="translate(844.8, 397.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-db" color="#f59e0b" opacity="0.39" transform="translate(944.1, 392.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-sql" color="#6ee7b7" opacity="0.22" transform="translate(1043.4, 387.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-dip" color="#34d399" opacity="0.28" transform="translate(1118.7, 404.0) rotate(-11) scale(1.16)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-pcb" color="#34d399" opacity="0.28" transform="translate(23.0, 398.0) rotate(1) scale(0.76)"/>
-        <use href="#ic-pwm" color="#f59e0b" opacity="0.33" transform="translate(122.3, 393.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-sql" color="#34d399" opacity="0.28" transform="translate(23.0, 398.0) rotate(1) scale(0.76)"/>
+        <use href="#ic-dip" color="#f59e0b" opacity="0.33" transform="translate(122.3, 393.0) rotate(-10) scale(0.96)"/>
         <use href="#ic-mcu" color="#6ee7b7" opacity="0.39" transform="translate(197.6, 388.0) rotate(19) scale(1.16)"/>
-        <use href="#ic-board" color="#34d399" opacity="0.22" transform="translate(296.9, 405.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-globe" color="#f59e0b" opacity="0.28" transform="translate(396.2, 400.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-sensor" color="#6ee7b7" opacity="0.33" transform="translate(471.5, 395.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-web" color="#34d399" opacity="0.22" transform="translate(296.9, 405.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-pcb" color="#f59e0b" opacity="0.28" transform="translate(396.2, 400.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-pwm" color="#6ee7b7" opacity="0.33" transform="translate(471.5, 395.0) rotate(-14) scale(0.76)"/>
         <use href="#ic-server" color="#34d399" opacity="0.39" transform="translate(570.8, 390.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-db" color="#f59e0b" opacity="0.22" transform="translate(670.2, 407.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-dip" color="#6ee7b7" opacity="0.28" transform="translate(769.5, 402.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-resistor" color="#34d399" opacity="0.33" transform="translate(844.8, 397.0) rotate(-18) scale(1.06)"/>
-        <use href="#ic-web" color="#f59e0b" opacity="0.39" transform="translate(944.1, 392.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-pcb" color="#6ee7b7" opacity="0.22" transform="translate(1043.4, 387.0) rotate(0) scale(0.96)"/>
-        <use href="#ic-pwm" color="#34d399" opacity="0.28" transform="translate(1118.7, 404.0) rotate(-11) scale(1.16)"/>
+        <use href="#ic-board" color="#f59e0b" opacity="0.22" transform="translate(670.2, 407.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-globe" color="#6ee7b7" opacity="0.28" transform="translate(769.5, 402.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-sensor" color="#34d399" opacity="0.33" transform="translate(844.8, 397.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-db" color="#f59e0b" opacity="0.39" transform="translate(944.1, 392.0) rotate(11) scale(0.76)"/>
+        <use href="#ic-sql" color="#6ee7b7" opacity="0.22" transform="translate(1043.4, 387.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-dip" color="#34d399" opacity="0.28" transform="translate(1118.7, 404.0) rotate(-11) scale(1.16)"/>
       </g>
     </g>
 
     <g class="scroll-right-2">
       <g>
         <use href="#ic-server" color="#10b981" opacity="0.33" transform="translate(18.0, 463.0) rotate(12) scale(1.06)"/>
-        <use href="#ic-db" color="#00e5ff" opacity="0.39" transform="translate(117.3, 458.0) rotate(1) scale(0.76)"/>
-        <use href="#ic-dip" color="#22d3ee" opacity="0.22" transform="translate(216.6, 453.0) rotate(-10) scale(0.96)"/>
-        <use href="#ic-resistor" color="#10b981" opacity="0.28" transform="translate(291.9, 470.0) rotate(19) scale(1.16)"/>
-        <use href="#ic-web" color="#00e5ff" opacity="0.33" transform="translate(391.2, 465.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-pcb" color="#22d3ee" opacity="0.39" transform="translate(490.5, 460.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-pwm" color="#10b981" opacity="0.22" transform="translate(565.8, 455.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-board" color="#00e5ff" opacity="0.39" transform="translate(117.3, 458.0) rotate(1) scale(0.76)"/>
+        <use href="#ic-globe" color="#22d3ee" opacity="0.22" transform="translate(216.6, 453.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-sensor" color="#10b981" opacity="0.28" transform="translate(291.9, 470.0) rotate(19) scale(1.16)"/>
+        <use href="#ic-db" color="#00e5ff" opacity="0.33" transform="translate(391.2, 465.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-sql" color="#22d3ee" opacity="0.39" transform="translate(490.5, 460.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-dip" color="#10b981" opacity="0.22" transform="translate(565.8, 455.0) rotate(-14) scale(0.76)"/>
         <use href="#ic-mcu" color="#00e5ff" opacity="0.28" transform="translate(665.2, 472.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-board" color="#22d3ee" opacity="0.33" transform="translate(764.5, 467.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-globe" color="#10b981" opacity="0.39" transform="translate(863.8, 462.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-sensor" color="#00e5ff" opacity="0.22" transform="translate(939.1, 457.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.33" transform="translate(764.5, 467.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-pcb" color="#10b981" opacity="0.39" transform="translate(863.8, 462.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-pwm" color="#00e5ff" opacity="0.22" transform="translate(939.1, 457.0) rotate(-18) scale(1.06)"/>
         <use href="#ic-server" color="#22d3ee" opacity="0.28" transform="translate(1038.4, 452.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-db" color="#10b981" opacity="0.33" transform="translate(1137.7, 469.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-board" color="#10b981" opacity="0.33" transform="translate(1137.7, 469.0) rotate(0) scale(0.96)"/>
       </g>
       <g transform="translate(1200, 0)">
         <use href="#ic-server" color="#10b981" opacity="0.33" transform="translate(18.0, 463.0) rotate(12) scale(1.06)"/>
-        <use href="#ic-db" color="#00e5ff" opacity="0.39" transform="translate(117.3, 458.0) rotate(1) scale(0.76)"/>
-        <use href="#ic-dip" color="#22d3ee" opacity="0.22" transform="translate(216.6, 453.0) rotate(-10) scale(0.96)"/>
-        <use href="#ic-resistor" color="#10b981" opacity="0.28" transform="translate(291.9, 470.0) rotate(19) scale(1.16)"/>
-        <use href="#ic-web" color="#00e5ff" opacity="0.33" transform="translate(391.2, 465.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-pcb" color="#22d3ee" opacity="0.39" transform="translate(490.5, 460.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-pwm" color="#10b981" opacity="0.22" transform="translate(565.8, 455.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-board" color="#00e5ff" opacity="0.39" transform="translate(117.3, 458.0) rotate(1) scale(0.76)"/>
+        <use href="#ic-globe" color="#22d3ee" opacity="0.22" transform="translate(216.6, 453.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-sensor" color="#10b981" opacity="0.28" transform="translate(291.9, 470.0) rotate(19) scale(1.16)"/>
+        <use href="#ic-db" color="#00e5ff" opacity="0.33" transform="translate(391.2, 465.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-sql" color="#22d3ee" opacity="0.39" transform="translate(490.5, 460.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-dip" color="#10b981" opacity="0.22" transform="translate(565.8, 455.0) rotate(-14) scale(0.76)"/>
         <use href="#ic-mcu" color="#00e5ff" opacity="0.28" transform="translate(665.2, 472.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-board" color="#22d3ee" opacity="0.33" transform="translate(764.5, 467.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-globe" color="#10b981" opacity="0.39" transform="translate(863.8, 462.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-sensor" color="#00e5ff" opacity="0.22" transform="translate(939.1, 457.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.33" transform="translate(764.5, 467.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-pcb" color="#10b981" opacity="0.39" transform="translate(863.8, 462.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-pwm" color="#00e5ff" opacity="0.22" transform="translate(939.1, 457.0) rotate(-18) scale(1.06)"/>
         <use href="#ic-server" color="#22d3ee" opacity="0.28" transform="translate(1038.4, 452.0) rotate(11) scale(0.76)"/>
-        <use href="#ic-db" color="#10b981" opacity="0.33" transform="translate(1137.7, 469.0) rotate(0) scale(0.96)"/>
+        <use href="#ic-board" color="#10b981" opacity="0.33" transform="translate(1137.7, 469.0) rotate(0) scale(0.96)"/>
       </g>
     </g>
 
     <g class="scroll-left-3">
       <g>
-        <use href="#ic-pwm" color="#6ee7b7" opacity="0.39" transform="translate(13.0, 528.0) rotate(-17) scale(0.86)"/>
+        <use href="#ic-dip" color="#6ee7b7" opacity="0.39" transform="translate(13.0, 528.0) rotate(-17) scale(0.86)"/>
         <use href="#ic-mcu" color="#34d399" opacity="0.22" transform="translate(112.3, 523.0) rotate(12) scale(1.06)"/>
-        <use href="#ic-board" color="#f59e0b" opacity="0.28" transform="translate(211.6, 518.0) rotate(1) scale(0.76)"/>
-        <use href="#ic-globe" color="#6ee7b7" opacity="0.33" transform="translate(286.9, 535.0) rotate(-10) scale(0.96)"/>
-        <use href="#ic-sensor" color="#34d399" opacity="0.39" transform="translate(386.2, 530.0) rotate(19) scale(1.16)"/>
+        <use href="#ic-web" color="#f59e0b" opacity="0.28" transform="translate(211.6, 518.0) rotate(1) scale(0.76)"/>
+        <use href="#ic-pcb" color="#6ee7b7" opacity="0.33" transform="translate(286.9, 535.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-pwm" color="#34d399" opacity="0.39" transform="translate(386.2, 530.0) rotate(19) scale(1.16)"/>
         <use href="#ic-server" color="#f59e0b" opacity="0.22" transform="translate(485.5, 525.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-db" color="#6ee7b7" opacity="0.28" transform="translate(584.8, 520.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-dip" color="#34d399" opacity="0.33" transform="translate(660.2, 515.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-resistor" color="#f59e0b" opacity="0.39" transform="translate(759.5, 532.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-web" color="#6ee7b7" opacity="0.22" transform="translate(858.8, 527.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-pcb" color="#34d399" opacity="0.28" transform="translate(934.1, 522.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-pwm" color="#f59e0b" opacity="0.33" transform="translate(1033.4, 517.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-board" color="#6ee7b7" opacity="0.28" transform="translate(584.8, 520.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-globe" color="#34d399" opacity="0.33" transform="translate(660.2, 515.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-sensor" color="#f59e0b" opacity="0.39" transform="translate(759.5, 532.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-db" color="#6ee7b7" opacity="0.22" transform="translate(858.8, 527.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-sql" color="#34d399" opacity="0.28" transform="translate(934.1, 522.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-dip" color="#f59e0b" opacity="0.33" transform="translate(1033.4, 517.0) rotate(-18) scale(1.06)"/>
         <use href="#ic-mcu" color="#6ee7b7" opacity="0.39" transform="translate(1132.7, 534.0) rotate(11) scale(0.76)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-pwm" color="#6ee7b7" opacity="0.39" transform="translate(13.0, 528.0) rotate(-17) scale(0.86)"/>
+        <use href="#ic-dip" color="#6ee7b7" opacity="0.39" transform="translate(13.0, 528.0) rotate(-17) scale(0.86)"/>
         <use href="#ic-mcu" color="#34d399" opacity="0.22" transform="translate(112.3, 523.0) rotate(12) scale(1.06)"/>
-        <use href="#ic-board" color="#f59e0b" opacity="0.28" transform="translate(211.6, 518.0) rotate(1) scale(0.76)"/>
-        <use href="#ic-globe" color="#6ee7b7" opacity="0.33" transform="translate(286.9, 535.0) rotate(-10) scale(0.96)"/>
-        <use href="#ic-sensor" color="#34d399" opacity="0.39" transform="translate(386.2, 530.0) rotate(19) scale(1.16)"/>
+        <use href="#ic-web" color="#f59e0b" opacity="0.28" transform="translate(211.6, 518.0) rotate(1) scale(0.76)"/>
+        <use href="#ic-pcb" color="#6ee7b7" opacity="0.33" transform="translate(286.9, 535.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-pwm" color="#34d399" opacity="0.39" transform="translate(386.2, 530.0) rotate(19) scale(1.16)"/>
         <use href="#ic-server" color="#f59e0b" opacity="0.22" transform="translate(485.5, 525.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-db" color="#6ee7b7" opacity="0.28" transform="translate(584.8, 520.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-dip" color="#34d399" opacity="0.33" transform="translate(660.2, 515.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-resistor" color="#f59e0b" opacity="0.39" transform="translate(759.5, 532.0) rotate(15) scale(0.96)"/>
-        <use href="#ic-web" color="#6ee7b7" opacity="0.22" transform="translate(858.8, 527.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-pcb" color="#34d399" opacity="0.28" transform="translate(934.1, 522.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-pwm" color="#f59e0b" opacity="0.33" transform="translate(1033.4, 517.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-board" color="#6ee7b7" opacity="0.28" transform="translate(584.8, 520.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-globe" color="#34d399" opacity="0.33" transform="translate(660.2, 515.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-sensor" color="#f59e0b" opacity="0.39" transform="translate(759.5, 532.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-db" color="#6ee7b7" opacity="0.22" transform="translate(858.8, 527.0) rotate(4) scale(1.16)"/>
+        <use href="#ic-sql" color="#34d399" opacity="0.28" transform="translate(934.1, 522.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-dip" color="#f59e0b" opacity="0.33" transform="translate(1033.4, 517.0) rotate(-18) scale(1.06)"/>
         <use href="#ic-mcu" color="#6ee7b7" opacity="0.39" transform="translate(1132.7, 534.0) rotate(11) scale(0.76)"/>
       </g>
     </g>
 
     <g class="scroll-right-1">
       <g>
-        <use href="#ic-db" color="#22d3ee" opacity="0.22" transform="translate(32.0, 593.0) rotate(-6) scale(1.16)"/>
-        <use href="#ic-dip" color="#10b981" opacity="0.28" transform="translate(107.3, 588.0) rotate(-17) scale(0.86)"/>
-        <use href="#ic-resistor" color="#00e5ff" opacity="0.33" transform="translate(206.6, 583.0) rotate(12) scale(1.06)"/>
-        <use href="#ic-web" color="#22d3ee" opacity="0.39" transform="translate(305.9, 600.0) rotate(1) scale(0.76)"/>
-        <use href="#ic-pcb" color="#10b981" opacity="0.22" transform="translate(381.2, 595.0) rotate(-10) scale(0.96)"/>
-        <use href="#ic-pwm" color="#00e5ff" opacity="0.28" transform="translate(480.5, 590.0) rotate(19) scale(1.16)"/>
+        <use href="#ic-board" color="#22d3ee" opacity="0.22" transform="translate(32.0, 593.0) rotate(-6) scale(1.16)"/>
+        <use href="#ic-globe" color="#10b981" opacity="0.28" transform="translate(107.3, 588.0) rotate(-17) scale(0.86)"/>
+        <use href="#ic-sensor" color="#00e5ff" opacity="0.33" transform="translate(206.6, 583.0) rotate(12) scale(1.06)"/>
+        <use href="#ic-db" color="#22d3ee" opacity="0.39" transform="translate(305.9, 600.0) rotate(1) scale(0.76)"/>
+        <use href="#ic-sql" color="#10b981" opacity="0.22" transform="translate(381.2, 595.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-dip" color="#00e5ff" opacity="0.28" transform="translate(480.5, 590.0) rotate(19) scale(1.16)"/>
         <use href="#ic-mcu" color="#22d3ee" opacity="0.33" transform="translate(579.8, 585.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-board" color="#10b981" opacity="0.39" transform="translate(679.2, 580.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-globe" color="#00e5ff" opacity="0.22" transform="translate(754.5, 597.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-sensor" color="#22d3ee" opacity="0.28" transform="translate(853.8, 592.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-web" color="#10b981" opacity="0.39" transform="translate(679.2, 580.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-pcb" color="#00e5ff" opacity="0.22" transform="translate(754.5, 597.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-pwm" color="#22d3ee" opacity="0.28" transform="translate(853.8, 592.0) rotate(15) scale(0.96)"/>
         <use href="#ic-server" color="#10b981" opacity="0.33" transform="translate(953.1, 587.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-db" color="#00e5ff" opacity="0.39" transform="translate(1028.4, 582.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-dip" color="#22d3ee" opacity="0.22" transform="translate(1127.7, 599.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-board" color="#00e5ff" opacity="0.39" transform="translate(1028.4, 582.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-globe" color="#22d3ee" opacity="0.22" transform="translate(1127.7, 599.0) rotate(-18) scale(1.06)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-db" color="#22d3ee" opacity="0.22" transform="translate(32.0, 593.0) rotate(-6) scale(1.16)"/>
-        <use href="#ic-dip" color="#10b981" opacity="0.28" transform="translate(107.3, 588.0) rotate(-17) scale(0.86)"/>
-        <use href="#ic-resistor" color="#00e5ff" opacity="0.33" transform="translate(206.6, 583.0) rotate(12) scale(1.06)"/>
-        <use href="#ic-web" color="#22d3ee" opacity="0.39" transform="translate(305.9, 600.0) rotate(1) scale(0.76)"/>
-        <use href="#ic-pcb" color="#10b981" opacity="0.22" transform="translate(381.2, 595.0) rotate(-10) scale(0.96)"/>
-        <use href="#ic-pwm" color="#00e5ff" opacity="0.28" transform="translate(480.5, 590.0) rotate(19) scale(1.16)"/>
+        <use href="#ic-board" color="#22d3ee" opacity="0.22" transform="translate(32.0, 593.0) rotate(-6) scale(1.16)"/>
+        <use href="#ic-globe" color="#10b981" opacity="0.28" transform="translate(107.3, 588.0) rotate(-17) scale(0.86)"/>
+        <use href="#ic-sensor" color="#00e5ff" opacity="0.33" transform="translate(206.6, 583.0) rotate(12) scale(1.06)"/>
+        <use href="#ic-db" color="#22d3ee" opacity="0.39" transform="translate(305.9, 600.0) rotate(1) scale(0.76)"/>
+        <use href="#ic-sql" color="#10b981" opacity="0.22" transform="translate(381.2, 595.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-dip" color="#00e5ff" opacity="0.28" transform="translate(480.5, 590.0) rotate(19) scale(1.16)"/>
         <use href="#ic-mcu" color="#22d3ee" opacity="0.33" transform="translate(579.8, 585.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-board" color="#10b981" opacity="0.39" transform="translate(679.2, 580.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-globe" color="#00e5ff" opacity="0.22" transform="translate(754.5, 597.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-sensor" color="#22d3ee" opacity="0.28" transform="translate(853.8, 592.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-web" color="#10b981" opacity="0.39" transform="translate(679.2, 580.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-pcb" color="#00e5ff" opacity="0.22" transform="translate(754.5, 597.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-pwm" color="#22d3ee" opacity="0.28" transform="translate(853.8, 592.0) rotate(15) scale(0.96)"/>
         <use href="#ic-server" color="#10b981" opacity="0.33" transform="translate(953.1, 587.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-db" color="#00e5ff" opacity="0.39" transform="translate(1028.4, 582.0) rotate(-7) scale(0.86)"/>
-        <use href="#ic-dip" color="#22d3ee" opacity="0.22" transform="translate(1127.7, 599.0) rotate(-18) scale(1.06)"/>
+        <use href="#ic-board" color="#00e5ff" opacity="0.39" transform="translate(1028.4, 582.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-globe" color="#22d3ee" opacity="0.22" transform="translate(1127.7, 599.0) rotate(-18) scale(1.06)"/>
       </g>
     </g>
 
     <g class="scroll-left-2">
       <g>
         <use href="#ic-mcu" color="#f59e0b" opacity="0.28" transform="translate(27.0, 658.0) rotate(5) scale(0.96)"/>
-        <use href="#ic-board" color="#6ee7b7" opacity="0.33" transform="translate(102.3, 653.0) rotate(-6) scale(1.16)"/>
-        <use href="#ic-globe" color="#34d399" opacity="0.39" transform="translate(201.6, 648.0) rotate(-17) scale(0.86)"/>
-        <use href="#ic-sensor" color="#f59e0b" opacity="0.22" transform="translate(300.9, 643.0) rotate(12) scale(1.06)"/>
+        <use href="#ic-web" color="#6ee7b7" opacity="0.33" transform="translate(102.3, 653.0) rotate(-6) scale(1.16)"/>
+        <use href="#ic-pcb" color="#34d399" opacity="0.39" transform="translate(201.6, 648.0) rotate(-17) scale(0.86)"/>
+        <use href="#ic-pwm" color="#f59e0b" opacity="0.22" transform="translate(300.9, 643.0) rotate(12) scale(1.06)"/>
         <use href="#ic-server" color="#6ee7b7" opacity="0.28" transform="translate(400.2, 660.0) rotate(1) scale(0.76)"/>
-        <use href="#ic-db" color="#34d399" opacity="0.33" transform="translate(475.5, 655.0) rotate(-10) scale(0.96)"/>
-        <use href="#ic-dip" color="#f59e0b" opacity="0.39" transform="translate(574.8, 650.0) rotate(19) scale(1.16)"/>
-        <use href="#ic-resistor" color="#6ee7b7" opacity="0.22" transform="translate(674.2, 645.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-web" color="#34d399" opacity="0.28" transform="translate(749.5, 662.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-pcb" color="#f59e0b" opacity="0.33" transform="translate(848.8, 657.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-pwm" color="#6ee7b7" opacity="0.39" transform="translate(948.1, 652.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-board" color="#34d399" opacity="0.33" transform="translate(475.5, 655.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-globe" color="#f59e0b" opacity="0.39" transform="translate(574.8, 650.0) rotate(19) scale(1.16)"/>
+        <use href="#ic-sensor" color="#6ee7b7" opacity="0.22" transform="translate(674.2, 645.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-db" color="#34d399" opacity="0.28" transform="translate(749.5, 662.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-sql" color="#f59e0b" opacity="0.33" transform="translate(848.8, 657.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-dip" color="#6ee7b7" opacity="0.39" transform="translate(948.1, 652.0) rotate(15) scale(0.96)"/>
         <use href="#ic-mcu" color="#34d399" opacity="0.22" transform="translate(1047.4, 647.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-board" color="#f59e0b" opacity="0.28" transform="translate(1122.7, 664.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-web" color="#f59e0b" opacity="0.28" transform="translate(1122.7, 664.0) rotate(-7) scale(0.86)"/>
       </g>
       <g transform="translate(1200, 0)">
         <use href="#ic-mcu" color="#f59e0b" opacity="0.28" transform="translate(27.0, 658.0) rotate(5) scale(0.96)"/>
-        <use href="#ic-board" color="#6ee7b7" opacity="0.33" transform="translate(102.3, 653.0) rotate(-6) scale(1.16)"/>
-        <use href="#ic-globe" color="#34d399" opacity="0.39" transform="translate(201.6, 648.0) rotate(-17) scale(0.86)"/>
-        <use href="#ic-sensor" color="#f59e0b" opacity="0.22" transform="translate(300.9, 643.0) rotate(12) scale(1.06)"/>
+        <use href="#ic-web" color="#6ee7b7" opacity="0.33" transform="translate(102.3, 653.0) rotate(-6) scale(1.16)"/>
+        <use href="#ic-pcb" color="#34d399" opacity="0.39" transform="translate(201.6, 648.0) rotate(-17) scale(0.86)"/>
+        <use href="#ic-pwm" color="#f59e0b" opacity="0.22" transform="translate(300.9, 643.0) rotate(12) scale(1.06)"/>
         <use href="#ic-server" color="#6ee7b7" opacity="0.28" transform="translate(400.2, 660.0) rotate(1) scale(0.76)"/>
-        <use href="#ic-db" color="#34d399" opacity="0.33" transform="translate(475.5, 655.0) rotate(-10) scale(0.96)"/>
-        <use href="#ic-dip" color="#f59e0b" opacity="0.39" transform="translate(574.8, 650.0) rotate(19) scale(1.16)"/>
-        <use href="#ic-resistor" color="#6ee7b7" opacity="0.22" transform="translate(674.2, 645.0) rotate(8) scale(0.86)"/>
-        <use href="#ic-web" color="#34d399" opacity="0.28" transform="translate(749.5, 662.0) rotate(-3) scale(1.06)"/>
-        <use href="#ic-pcb" color="#f59e0b" opacity="0.33" transform="translate(848.8, 657.0) rotate(-14) scale(0.76)"/>
-        <use href="#ic-pwm" color="#6ee7b7" opacity="0.39" transform="translate(948.1, 652.0) rotate(15) scale(0.96)"/>
+        <use href="#ic-board" color="#34d399" opacity="0.33" transform="translate(475.5, 655.0) rotate(-10) scale(0.96)"/>
+        <use href="#ic-globe" color="#f59e0b" opacity="0.39" transform="translate(574.8, 650.0) rotate(19) scale(1.16)"/>
+        <use href="#ic-sensor" color="#6ee7b7" opacity="0.22" transform="translate(674.2, 645.0) rotate(8) scale(0.86)"/>
+        <use href="#ic-db" color="#34d399" opacity="0.28" transform="translate(749.5, 662.0) rotate(-3) scale(1.06)"/>
+        <use href="#ic-sql" color="#f59e0b" opacity="0.33" transform="translate(848.8, 657.0) rotate(-14) scale(0.76)"/>
+        <use href="#ic-dip" color="#6ee7b7" opacity="0.39" transform="translate(948.1, 652.0) rotate(15) scale(0.96)"/>
         <use href="#ic-mcu" color="#34d399" opacity="0.22" transform="translate(1047.4, 647.0) rotate(4) scale(1.16)"/>
-        <use href="#ic-board" color="#f59e0b" opacity="0.28" transform="translate(1122.7, 664.0) rotate(-7) scale(0.86)"/>
+        <use href="#ic-web" color="#f59e0b" opacity="0.28" transform="translate(1122.7, 664.0) rotate(-7) scale(0.86)"/>
       </g>
     </g>
 
@@ -529,14 +534,14 @@
     <!-- About Glass Card -->
     <g transform="translate(44, 28)">
       <rect width="1112" height="186" rx="18" fill="#040d0b" fill-opacity="0.85" stroke="#10b981" stroke-opacity="0.5" stroke-width="1.4"/>
-      <text x="34" y="46" fill="#34d399" font-size="26" font-weight="800" letter-spacing="1.4" class="f-title">ABOUT ME — HARDWARE, SERVER &amp; WEB</text>
-      <rect x="34" y="56" width="160" height="3.5" rx="1.7" fill="url(#accentGrad)"/>
-      <text x="34" y="96" fill="#f1f5f9" font-size="20" font-weight="600" class="f-sans">Developer &amp; engineer building complete systems from silicon to server and browser.</text>
-      <text x="34" y="130" fill="#cbd5e1" font-size="18.5" class="f-sans">I develop low-level Microcontroller firmware &amp; PCB hardware, deploy reliable Linux backend</text>
-      <text x="34" y="160" fill="#cbd5e1" font-size="18.5" class="f-sans">servers &amp; APIs, and craft modern responsive Websites &amp; real-time monitoring dashboards.</text>
+      <text x="34" y="46" fill="#34d399" font-size="26" font-weight="800" letter-spacing="1.4" class="f-title">ABOUT ME — HARDWARE, SERVER, DATABASE &amp; WEB</text>
+      <rect x="34" y="56" width="200" height="3.5" rx="1.7" fill="url(#accentGrad)"/>
+      <text x="34" y="96" fill="#f1f5f9" font-size="20" font-weight="600" class="f-sans">Developer &amp; engineer building end-to-end systems from silicon to database and browser.</text>
+      <text x="34" y="130" fill="#cbd5e1" font-size="18.5" class="f-sans">I build Microcontroller firmware &amp; PCB hardware, run reliable Linux backend Servers,</text>
+      <text x="34" y="160" fill="#cbd5e1" font-size="18.5" class="f-sans">architect high-performance Databases, and craft modern Websites &amp; real-time dashboards.</text>
     </g>
 
-    <!-- 2x2 Focus Area Cards -->
+    <!-- 2x2 Pillar Cards (Microcontroller, Server, Database, Website) -->
     <g transform="translate(44, 238)">
       <!-- Card 1: Microcontroller & PCB -->
       <g transform="translate(0, 0)">
@@ -544,28 +549,28 @@
         <use href="#ic-mcu" color="#10b981" transform="translate(26, 22) scale(1.15)"/>
         <text x="88" y="54" fill="#ffffff" font-size="25" font-weight="800" class="f-title">Microcontroller &amp; PCB</text>
         <text x="30" y="98" fill="#e2e8f0" font-size="18.5" class="f-sans">• ESP32, ESP8266, Arduino &amp; STM32</text>
-        <text x="30" y="130" fill="#e2e8f0" font-size="18.5" class="f-sans">• Sensors, Actuators &amp; Custom PCB Design</text>
+        <text x="30" y="130" fill="#e2e8f0" font-size="18.5" class="f-sans">• UART, I2C, SPI, PWM, Sensors &amp; PCB</text>
         <text x="30" y="164" fill="#34d399" font-size="16" font-weight="700" class="f-mono">C / C++  •  PlatformIO  •  FreeRTOS</text>
       </g>
 
-      <!-- Card 2: Firmware & Hardware Bus -->
+      <!-- Card 2: Server & Backend -->
       <g transform="translate(568, 0)">
-        <rect width="544" height="186" rx="16" fill="#040d0b" fill-opacity="0.86" stroke="#f59e0b" stroke-opacity="0.6" stroke-width="1.5"/>
-        <use href="#ic-pwm" color="#f59e0b" transform="translate(26, 22) scale(1.15)"/>
-        <text x="88" y="54" fill="#ffffff" font-size="25" font-weight="800" class="f-title">Firmware &amp; Protocols</text>
-        <text x="30" y="98" fill="#e2e8f0" font-size="18.5" class="f-sans">• UART, I2C, SPI, CAN, PWM &amp; ADC</text>
-        <text x="30" y="130" fill="#e2e8f0" font-size="18.5" class="f-sans">• Device-to-Server Telemetry (MQTT/HTTP)</text>
-        <text x="30" y="164" fill="#fbbf24" font-size="16" font-weight="700" class="f-mono">ESP-IDF  •  HAL  •  KiCad  •  LoRa</text>
-      </g>
-
-      <!-- Card 3: Server & Infrastructure -->
-      <g transform="translate(0, 208)">
         <rect width="544" height="186" rx="16" fill="#040d0b" fill-opacity="0.86" stroke="#00e5ff" stroke-opacity="0.6" stroke-width="1.5"/>
         <use href="#ic-server" color="#00e5ff" transform="translate(26, 22) scale(1.15)"/>
         <text x="88" y="54" fill="#ffffff" font-size="25" font-weight="800" class="f-title">Server &amp; Backend</text>
         <text x="30" y="98" fill="#e2e8f0" font-size="18.5" class="f-sans">• REST APIs, WebSocket &amp; MQTT Brokers</text>
-        <text x="30" y="130" fill="#e2e8f0" font-size="18.5" class="f-sans">• Linux VPS, Reverse Proxy &amp; Databases</text>
+        <text x="30" y="130" fill="#e2e8f0" font-size="18.5" class="f-sans">• Linux VPS, Reverse Proxy &amp; Containers</text>
         <text x="30" y="164" fill="#00e5ff" font-size="16" font-weight="700" class="f-mono">Linux  •  Nginx  •  Docker  •  Node.js</text>
+      </g>
+
+      <!-- Card 3: Database & Storage -->
+      <g transform="translate(0, 208)">
+        <rect width="544" height="186" rx="16" fill="#040d0b" fill-opacity="0.86" stroke="#f59e0b" stroke-opacity="0.6" stroke-width="1.5"/>
+        <use href="#ic-db" color="#f59e0b" transform="translate(26, 22) scale(1.15)"/>
+        <text x="88" y="54" fill="#ffffff" font-size="25" font-weight="800" class="f-title">Database &amp; Storage</text>
+        <text x="30" y="98" fill="#e2e8f0" font-size="18.5" class="f-sans">• SQL, NoSQL &amp; Time-Series Telemetry DB</text>
+        <text x="30" y="130" fill="#e2e8f0" font-size="18.5" class="f-sans">• Schema Design, Indexing &amp; Caching</text>
+        <text x="30" y="164" fill="#fbbf24" font-size="16" font-weight="700" class="f-mono">PostgreSQL  •  MySQL  •  MongoDB  •  Redis</text>
       </g>
 
       <!-- Card 4: Website Development -->

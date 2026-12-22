@@ -1,12 +1,12 @@
-<!-- ==================== HERO SECTION (ANIMATED MICROCONTROLLER, SERVER & WEB BACKGROUND) ==================== -->
+<!-- ==================== HERO SECTION (ANIMATED MICROCONTROLLER, SERVER, DATABASE & WEB) ==================== -->
 <p align="center">
-  <img src="./assets/bg-hero.svg" alt="Andi R. Rahman - Microcontroller, Server & Website" width="100%" />
+  <img src="./assets/bg-hero.svg" alt="Andi R. Rahman - Microcontroller, Server, Database & Website" width="100%" />
 </p>
 
 <!-- Typing Animation & Live Profile Badges -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=10B981&center=true&vCenter=true&width=920&lines=Microcontroller+%26+Embedded+Systems+Engineer;Building+Scalable+Backend+Servers+%26+APIs;Crafting+Modern+Websites+%26+Live+Dashboards;Connecting+Hardware%2C+Server+%26+Web+Seamlessly" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=10B981&center=true&vCenter=true&width=920&lines=Microcontroller+%26+Embedded+Systems+Engineer;Building+Scalable+Backend+Servers+%26+APIs;Designing+Fast+SQL%2C+NoSQL+%26+Time-Series+Databases;Crafting+Modern+Websites+%26+Live+Dashboards" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,26 +19,27 @@
 
 <!-- ==================== ABOUT & CORE FOCUS (ANIMATED BACKGROUND) ==================== -->
 <p align="center">
-  <img src="./assets/bg-about.svg" alt="About Me - Microcontroller, Server and Website" width="100%" />
+  <img src="./assets/bg-about.svg" alt="About Me - Microcontroller, Server, Database and Website" width="100%" />
 </p>
 
 <!-- ==================== TECH STACK (ANIMATED BACKGROUND) ==================== -->
 <p align="center">
-  <img src="./assets/bg-stack.svg" alt="Microcontroller, Server and Website Stack" width="100%" />
+  <img src="./assets/bg-stack.svg" alt="Microcontroller, Server, Database and Website Stack" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,c,cpp,linux,nginx,docker,nodejs,express,postgres,mysql,html,css,js,ts,react,nextjs,tailwind,git,vscode&perline=10&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=arduino,c,cpp,linux,nginx,docker,nodejs,express,postgres,mysql,mongodb,redis,sqlite,supabase,html,css,js,ts,react,nextjs,tailwind,git&perline=11&theme=dark" alt="Tech Stack Icons" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
   <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/PlatformIO-FF7F00?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO" />
   <img src="https://img.shields.io/badge/Linux%20Server-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Server" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
 </p>
 
@@ -49,9 +50,9 @@
 | Project | Category | Tech Stack | Description |
 | :--- | :--- | :--- | :--- |
 | **[ESP32 Smart Sensor Node](https://github.com/AndiRRahman/repo-1)** | 🔌 Microcontroller | ESP32, C++, FreeRTOS, MQTT | Real-time sensor acquisition & relay automation controller. |
-| **[Telemetry & API Server](https://github.com/AndiRRahman/repo-2)** | 🖥️ Server | Node.js, Nginx, Docker, PostgreSQL | High-availability backend server & MQTT/REST gateway for hardware. |
-| **[Hardware Web Dashboard](https://github.com/AndiRRahman/repo-3)** | 💻 Website | Next.js, TypeScript, Tailwind, WebSocket | Live web control panel & monitoring interface for connected devices. |
-| **[STM32 Motor & PCB Driver](https://github.com/AndiRRahman/repo-4)** | 🛠️ Embedded / PCB | STM32, Embedded C, PWM, KiCad | Custom PCB & precision motor control firmware using hardware timers. |
+| **[Telemetry & API Server](https://github.com/AndiRRahman/repo-2)** | 🖥️ Server | Node.js, Nginx, Docker, WebSocket | High-availability backend server & MQTT/REST gateway for hardware. |
+| **[Sensor Data Warehouse](https://github.com/AndiRRahman/repo-3)** | 🗄️ Database | PostgreSQL, InfluxDB, Redis | High-throughput time-series & relational storage for sensor logs. |
+| **[Hardware Web Dashboard](https://github.com/AndiRRahman/repo-4)** | 💻 Website | Next.js, TypeScript, Tailwind CSS | Live web control panel & monitoring interface for connected devices. |
 
 ---
 
@@ -89,7 +90,7 @@
   </a>
 </p>
 
-<!-- ==================== FOOTER (ANIMATED MICROCONTROLLER, SERVER & WEB BACKGROUND) ==================== -->
+<!-- ==================== FOOTER (ANIMATED MICROCONTROLLER, SERVER, DATABASE & WEB) ==================== -->
 <p align="center">
-  <img src="./assets/bg-footer.svg" alt="From Silicon to Server and Website" width="100%" />
+  <img src="./assets/bg-footer.svg" alt="From Silicon to Server, Database and Website" width="100%" />
 </p>
