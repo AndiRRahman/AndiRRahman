@@ -1,22 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 196" width="1200" height="196">
   <defs>
+    <!-- Dark PCB Solder Mask Gradient -->
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070b14"/>
-      <stop offset="50%" stop-color="#0d1526"/>
-      <stop offset="100%" stop-color="#091628"/>
+      <stop offset="0%" stop-color="#040d0b"/>
+      <stop offset="50%" stop-color="#071a15"/>
+      <stop offset="100%" stop-color="#06141a"/>
     </linearGradient>
+    <!-- Emerald-Cyan-Gold PCB Accent -->
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00d4ff"/>
-      <stop offset="50%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
     </linearGradient>
     <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
-      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.08"/>
-      <stop offset="70%" stop-color="#070b14" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#04070e" stop-opacity="0.55"/>
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.10"/>
+      <stop offset="70%" stop-color="#040d0b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#020806" stop-opacity="0.58"/>
     </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.4"/>
+    <!-- PCB Dot/Grid Pattern -->
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#134e4a" stroke-width="0.7" opacity="0.42"/>
+      <circle cx="0" cy="0" r="1.2" fill="#10b981" opacity="0.35"/>
     </pattern>
     <clipPath id="panelClip">
       <rect width="1200" height="196" rx="18"/>
@@ -26,97 +30,101 @@
       <feComposite in="SourceGraphic" in2="blur" operator="over"/>
     </filter>
     
-    <!-- Microcontroller IC Chip -->
+    <!-- 1. QFP Microcontroller IC Chip -->
     <g id="ic-mcu" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <rect x="8" y="8" width="24" height="24" rx="3"/>
       <rect x="14" y="14" width="12" height="12" rx="1.5"/>
+      <circle cx="11.5" cy="11.5" r="1.2" fill="currentColor"/>
       <line x1="14" y1="2" x2="14" y2="8"/><line x1="20" y1="2" x2="20" y2="8"/><line x1="26" y1="2" x2="26" y2="8"/>
       <line x1="14" y1="32" x2="14" y2="38"/><line x1="20" y1="32" x2="20" y2="38"/><line x1="26" y1="32" x2="26" y2="38"/>
       <line x1="2" y1="14" x2="8" y2="14"/><line x1="2" y1="20" x2="8" y2="20"/><line x1="2" y1="26" x2="8" y2="26"/>
       <line x1="32" y1="14" x2="38" y2="14"/><line x1="32" y1="20" x2="38" y2="20"/><line x1="32" y1="26" x2="38" y2="26"/>
     </g>
 
-    <!-- IoT Wireless & Nodes -->
-    <g id="ic-iot" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-      <path d="M 8 16 A 16 16 0 0 1 32 16"/>
-      <path d="M 13 21 A 10 10 0 0 1 27 21"/>
-      <circle cx="20" cy="26" r="3" fill="currentColor"/>
-      <line x1="20" y1="29" x2="10" y2="36"/>
-      <line x1="20" y1="29" x2="30" y2="36"/>
-      <circle cx="10" cy="36" r="2.2" fill="currentColor"/>
-      <circle cx="30" cy="36" r="2.2" fill="currentColor"/>
+    <!-- 2. DIP Microcontroller (ATmega / Classic IC) -->
+    <g id="ic-dip" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="10" y="4" width="20" height="32" rx="2.5"/>
+      <path d="M 16 4 A 4 4 0 0 0 24 4"/>
+      <line x1="4" y1="9" x2="10" y2="9"/><line x1="4" y1="16" x2="10" y2="16"/><line x1="4" y1="23" x2="10" y2="23"/><line x1="4" y1="30" x2="10" y2="30"/>
+      <line x1="30" y1="9" x2="36" y2="9"/><line x1="30" y1="16" x2="36" y2="16"/><line x1="30" y1="23" x2="36" y2="23"/><line x1="30" y1="30" x2="36" y2="30"/>
     </g>
 
-    <!-- Artificial Intelligence Neural Network -->
-    <g id="ic-ai" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-      <line x1="7" y1="12" x2="20" y2="7"/><line x1="7" y1="12" x2="20" y2="20"/><line x1="7" y1="12" x2="20" y2="33"/>
-      <line x1="7" y1="28" x2="20" y2="7"/><line x1="7" y1="28" x2="20" y2="20"/><line x1="7" y1="28" x2="20" y2="33"/>
-      <line x1="20" y1="7" x2="33" y2="14"/><line x1="20" y1="20" x2="33" y2="14"/><line x1="20" y1="33" x2="33" y2="14"/>
-      <line x1="20" y1="7" x2="33" y2="26"/><line x1="20" y1="20" x2="33" y2="26"/><line x1="20" y1="33" x2="33" y2="26"/>
-      <circle cx="7" cy="12" r="2.8" fill="currentColor"/><circle cx="7" cy="28" r="2.8" fill="currentColor"/>
-      <circle cx="20" cy="7" r="2.8" fill="currentColor"/><circle cx="20" cy="20" r="3" fill="currentColor"/><circle cx="20" cy="33" r="2.8" fill="currentColor"/>
-      <circle cx="33" cy="14" r="2.8" fill="currentColor"/><circle cx="33" cy="26" r="2.8" fill="currentColor"/>
+    <!-- 3. Dev Board (ESP32 / Arduino PCB) -->
+    <g id="ic-board" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6" y="4" width="28" height="32" rx="3"/>
+      <rect x="15" y="1" width="10" height="5" rx="1"/>
+      <rect x="13" y="12" width="14" height="12" rx="1.5"/>
+      <circle cx="10" cy="10" r="1.2" fill="currentColor"/><circle cx="10" cy="16" r="1.2" fill="currentColor"/><circle cx="10" cy="22" r="1.2" fill="currentColor"/><circle cx="10" cy="28" r="1.2" fill="currentColor"/>
+      <circle cx="30" cy="10" r="1.2" fill="currentColor"/><circle cx="30" cy="16" r="1.2" fill="currentColor"/><circle cx="30" cy="22" r="1.2" fill="currentColor"/><circle cx="30" cy="28" r="1.2" fill="currentColor"/>
+      <rect x="17" y="28" width="6" height="4" rx="1"/>
     </g>
 
-    <!-- Web Browser </> -->
-    <g id="ic-web" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="3" y="6" width="34" height="28" rx="4"/>
-      <line x1="3" y1="13" x2="37" y2="13"/>
-      <polyline points="15,19 10,24 15,29"/>
-      <polyline points="25,19 30,24 25,29"/>
-      <line x1="22" y1="18" x2="18" y2="30"/>
+    <!-- 4. Resistor Electronic Symbol -->
+    <g id="ic-resistor" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="2,20 8,20 11,13 15,27 19,13 23,27 27,13 30,20 38,20"/>
     </g>
 
-    <!-- Robot / Automation -->
-    <g id="ic-robot" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="20" y1="4" x2="20" y2="10"/>
-      <circle cx="20" cy="3" r="1.8" fill="currentColor"/>
-      <rect x="7" y="10" width="26" height="22" rx="5"/>
-      <circle cx="15" cy="19" r="2.2" fill="currentColor"/>
-      <circle cx="25" cy="19" r="2.2" fill="currentColor"/>
-      <line x1="14" y1="26" x2="26" y2="26"/>
-      <line x1="3" y1="18" x2="7" y2="18"/><line x1="33" y1="18" x2="37" y2="18"/>
+    <!-- 5. Capacitor & Ground Symbol -->
+    <g id="ic-cap" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <line x1="4" y1="20" x2="16" y2="20"/>
+      <line x1="16" y1="10" x2="16" y2="30"/>
+      <line x1="24" y1="10" x2="24" y2="30"/>
+      <line x1="24" y1="20" x2="36" y2="20"/>
     </g>
 
-    <!-- Cloud IoT -->
-    <g id="ic-cloud" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M 11 29 H 30 A 6 6 0 0 0 31 17 A 9 9 0 0 0 14 14 A 7 7 0 0 0 11 29 Z"/>
-      <line x1="20" y1="29" x2="20" y2="36"/>
-      <circle cx="20" cy="36" r="2" fill="currentColor"/>
+    <!-- 6. LED Diode with Rays -->
+    <g id="ic-led" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="10,14 24,22 10,30"/>
+      <line x1="24" y1="14" x2="24" y2="30"/>
+      <line x1="3" y1="22" x2="10" y2="22"/>
+      <line x1="24" y1="22" x2="35" y2="22"/>
+      <line x1="21" y1="11" x2="27" y2="5"/><polyline points="24,5 27,5 27,8"/>
+      <line x1="27" y1="14" x2="33" y2="8"/><polyline points="30,8 33,8 33,11"/>
     </g>
 
-    <!-- Sensor / Radar -->
-    <g id="ic-sensor" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-      <circle cx="20" cy="20" r="15" stroke-dasharray="4 4"/>
-      <circle cx="20" cy="20" r="9"/>
-      <circle cx="20" cy="20" r="3" fill="currentColor"/>
-      <line x1="20" y1="20" x2="31" y2="11"/>
+    <!-- 7. PWM / Digital Clock Signal -->
+    <g id="ic-pwm" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="2,28 8,28 8,12 16,12 16,28 24,28 24,12 32,12 32,28 38,28"/>
     </g>
 
-    <!-- Circuit / Board Trace -->
+    <!-- 8. PCB Copper Traces & Vias -->
     <g id="ic-pcb" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="7" cy="10" r="3"/>
       <circle cx="33" cy="30" r="3"/>
       <circle cx="33" cy="10" r="3"/>
+      <circle cx="7" cy="30" r="3"/>
       <polyline points="10,10 18,10 24,18 24,30 30,30"/>
       <polyline points="20,14 25,10 30,10"/>
+      <polyline points="10,30 16,30 19,25"/>
     </g>
 
-    <!-- Code Brackets { } -->
-    <g id="ic-code" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M 14 8 C 10 8 10 12 10 16 C 10 18 8 20 6 20 C 8 20 10 22 10 24 C 10 28 10 32 14 32"/>
-      <path d="M 26 8 C 30 8 30 12 30 16 C 30 18 32 20 34 20 C 32 20 30 22 30 24 C 30 28 30 32 26 32"/>
-      <circle cx="20" cy="20" r="2" fill="currentColor"/>
+    <!-- 9. Hardware Sensor Module -->
+    <g id="ic-sensor" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="10" width="32" height="18" rx="3"/>
+      <circle cx="13" cy="19" r="5"/>
+      <circle cx="27" cy="19" r="5"/>
+      <line x1="14" y1="28" x2="14" y2="35"/><line x1="18" y1="28" x2="18" y2="35"/>
+      <line x1="22" y1="28" x2="22" y2="35"/><line x1="26" y1="28" x2="26" y2="35"/>
+    </g>
+
+    <!-- 10. Servo / Actuator Gear -->
+    <g id="ic-gear" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="20" cy="20" r="7"/>
+      <circle cx="20" cy="20" r="2.5" fill="currentColor"/>
+      <line x1="20" y1="6" x2="20" y2="11"/><line x1="20" y1="29" x2="20" y2="34"/>
+      <line x1="6" y1="20" x2="11" y2="20"/><line x1="29" y1="20" x2="34" y2="20"/>
+      <line x1="10" y1="10" x2="14" y2="14"/><line x1="26" y1="26" x2="30" y2="30"/>
+      <line x1="30" y1="10" x2="26" y2="14"/><line x1="14" y1="26" x2="10" y2="30"/>
     </g>
 
     <style>
       
-      .scroll-left-1  { animation: scrollLeft 28s linear infinite; }
-      .scroll-left-2  { animation: scrollLeft 36s linear infinite; }
-      .scroll-left-3  { animation: scrollLeft 44s linear infinite; }
-      .scroll-right-1 { animation: scrollRight 30s linear infinite; }
-      .scroll-right-2 { animation: scrollRight 38s linear infinite; }
-      .scroll-right-3 { animation: scrollRight 46s linear infinite; }
+      .scroll-left-1  { animation: scrollLeft 26s linear infinite; }
+      .scroll-left-2  { animation: scrollLeft 34s linear infinite; }
+      .scroll-left-3  { animation: scrollLeft 42s linear infinite; }
+      .scroll-right-1 { animation: scrollRight 28s linear infinite; }
+      .scroll-right-2 { animation: scrollRight 36s linear infinite; }
+      .scroll-right-3 { animation: scrollRight 44s linear infinite; }
       @keyframes scrollLeft {
         0%   { transform: translateX(0px); }
         100% { transform: translateX(-1200px); }
@@ -124,11 +132,6 @@
       @keyframes scrollRight {
         0%   { transform: translateX(-1200px); }
         100% { transform: translateX(0px); }
-      }
-      .pulse { animation: pulseAnim 2.8s ease-in-out infinite; }
-      @keyframes pulseAnim {
-        0%, 100% { opacity: 0.5; }
-        50%      { opacity: 1; }
       }
       .f-title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; }
       .f-sans  { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
@@ -138,102 +141,141 @@
   </defs>
 
   <g clip-path="url(#panelClip)">
-    <!-- Base Dark Tech Canvas -->
+    <!-- Base Dark PCB Canvas -->
     <rect width="1200" height="196" fill="url(#bgGrad)"/>
     <rect width="1200" height="196" fill="url(#grid)"/>
 
-    <!-- DENSE ANIMATED MOVING ICON BACKGROUND -->
+    <!-- DENSE ANIMATED MOVING MICROCONTROLLER ICON BACKGROUND -->
     
     <g class="scroll-left-1">
       <g>
-        <use href="#ic-web" color="#22d3ee" opacity="0.26" transform="translate(25.0, 5.0) rotate(5) scale(0.83)"/>
-        <use href="#ic-sensor" color="#818cf8" opacity="0.31" transform="translate(130.0, 22.0) rotate(-6) scale(1.05)"/>
-        <use href="#ic-mcu" color="#38bdf8" opacity="0.36" transform="translate(235.0, 15.0) rotate(-17) scale(0.72)"/>
-        <use href="#ic-web" color="#22d3ee" opacity="0.20" transform="translate(314.0, 8.0) rotate(12) scale(0.94)"/>
-        <use href="#ic-sensor" color="#818cf8" opacity="0.26" transform="translate(419.0, 25.0) rotate(1) scale(1.16)"/>
-        <use href="#ic-mcu" color="#38bdf8" opacity="0.31" transform="translate(524.0, 18.0) rotate(-10) scale(0.83)"/>
-        <use href="#ic-web" color="#22d3ee" opacity="0.36" transform="translate(629.0, 11.0) rotate(19) scale(1.05)"/>
-        <use href="#ic-sensor" color="#818cf8" opacity="0.20" transform="translate(734.0, 4.0) rotate(8) scale(0.72)"/>
-        <use href="#ic-mcu" color="#38bdf8" opacity="0.26" transform="translate(813.0, 21.0) rotate(-3) scale(0.94)"/>
-        <use href="#ic-web" color="#22d3ee" opacity="0.31" transform="translate(918.0, 14.0) rotate(-14) scale(1.16)"/>
-        <use href="#ic-sensor" color="#818cf8" opacity="0.36" transform="translate(1023.0, 7.0) rotate(15) scale(0.83)"/>
-        <use href="#ic-mcu" color="#38bdf8" opacity="0.20" transform="translate(1128.0, 24.0) rotate(4) scale(1.05)"/>
+        <use href="#ic-dip" color="#f59e0b" opacity="0.28" transform="translate(19.0, 18.0) rotate(5) scale(0.86)"/>
+        <use href="#ic-cap" color="#6ee7b7" opacity="0.33" transform="translate(118.3, 13.0) rotate(-6) scale(1.06)"/>
+        <use href="#ic-pcb" color="#34d399" opacity="0.39" transform="translate(217.6, 8.0) rotate(-17) scale(0.76)"/>
+        <use href="#ic-mcu" color="#f59e0b" opacity="0.22" transform="translate(292.9, 3.0) rotate(12) scale(0.96)"/>
+        <use href="#ic-resistor" color="#6ee7b7" opacity="0.28" transform="translate(392.2, 20.0) rotate(1) scale(1.16)"/>
+        <use href="#ic-pwm" color="#34d399" opacity="0.33" transform="translate(491.5, 15.0) rotate(-10) scale(0.86)"/>
+        <use href="#ic-gear" color="#f59e0b" opacity="0.39" transform="translate(566.8, 10.0) rotate(19) scale(1.06)"/>
+        <use href="#ic-board" color="#6ee7b7" opacity="0.22" transform="translate(666.2, 5.0) rotate(8) scale(0.76)"/>
+        <use href="#ic-led" color="#34d399" opacity="0.28" transform="translate(765.5, 22.0) rotate(-3) scale(0.96)"/>
+        <use href="#ic-sensor" color="#f59e0b" opacity="0.33" transform="translate(840.8, 17.0) rotate(-14) scale(1.16)"/>
+        <use href="#ic-dip" color="#6ee7b7" opacity="0.39" transform="translate(940.1, 12.0) rotate(15) scale(0.86)"/>
+        <use href="#ic-cap" color="#34d399" opacity="0.22" transform="translate(1039.4, 7.0) rotate(4) scale(1.06)"/>
+        <use href="#ic-pcb" color="#f59e0b" opacity="0.28" transform="translate(1138.7, 24.0) rotate(-7) scale(0.76)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-web" color="#22d3ee" opacity="0.26" transform="translate(25.0, 5.0) rotate(5) scale(0.83)"/>
-        <use href="#ic-sensor" color="#818cf8" opacity="0.31" transform="translate(130.0, 22.0) rotate(-6) scale(1.05)"/>
-        <use href="#ic-mcu" color="#38bdf8" opacity="0.36" transform="translate(235.0, 15.0) rotate(-17) scale(0.72)"/>
-        <use href="#ic-web" color="#22d3ee" opacity="0.20" transform="translate(314.0, 8.0) rotate(12) scale(0.94)"/>
-        <use href="#ic-sensor" color="#818cf8" opacity="0.26" transform="translate(419.0, 25.0) rotate(1) scale(1.16)"/>
-        <use href="#ic-mcu" color="#38bdf8" opacity="0.31" transform="translate(524.0, 18.0) rotate(-10) scale(0.83)"/>
-        <use href="#ic-web" color="#22d3ee" opacity="0.36" transform="translate(629.0, 11.0) rotate(19) scale(1.05)"/>
-        <use href="#ic-sensor" color="#818cf8" opacity="0.20" transform="translate(734.0, 4.0) rotate(8) scale(0.72)"/>
-        <use href="#ic-mcu" color="#38bdf8" opacity="0.26" transform="translate(813.0, 21.0) rotate(-3) scale(0.94)"/>
-        <use href="#ic-web" color="#22d3ee" opacity="0.31" transform="translate(918.0, 14.0) rotate(-14) scale(1.16)"/>
-        <use href="#ic-sensor" color="#818cf8" opacity="0.36" transform="translate(1023.0, 7.0) rotate(15) scale(0.83)"/>
-        <use href="#ic-mcu" color="#38bdf8" opacity="0.20" transform="translate(1128.0, 24.0) rotate(4) scale(1.05)"/>
+        <use href="#ic-dip" color="#f59e0b" opacity="0.28" transform="translate(19.0, 18.0) rotate(5) scale(0.86)"/>
+        <use href="#ic-cap" color="#6ee7b7" opacity="0.33" transform="translate(118.3, 13.0) rotate(-6) scale(1.06)"/>
+        <use href="#ic-pcb" color="#34d399" opacity="0.39" transform="translate(217.6, 8.0) rotate(-17) scale(0.76)"/>
+        <use href="#ic-mcu" color="#f59e0b" opacity="0.22" transform="translate(292.9, 3.0) rotate(12) scale(0.96)"/>
+        <use href="#ic-resistor" color="#6ee7b7" opacity="0.28" transform="translate(392.2, 20.0) rotate(1) scale(1.16)"/>
+        <use href="#ic-pwm" color="#34d399" opacity="0.33" transform="translate(491.5, 15.0) rotate(-10) scale(0.86)"/>
+        <use href="#ic-gear" color="#f59e0b" opacity="0.39" transform="translate(566.8, 10.0) rotate(19) scale(1.06)"/>
+        <use href="#ic-board" color="#6ee7b7" opacity="0.22" transform="translate(666.2, 5.0) rotate(8) scale(0.76)"/>
+        <use href="#ic-led" color="#34d399" opacity="0.28" transform="translate(765.5, 22.0) rotate(-3) scale(0.96)"/>
+        <use href="#ic-sensor" color="#f59e0b" opacity="0.33" transform="translate(840.8, 17.0) rotate(-14) scale(1.16)"/>
+        <use href="#ic-dip" color="#6ee7b7" opacity="0.39" transform="translate(940.1, 12.0) rotate(15) scale(0.86)"/>
+        <use href="#ic-cap" color="#34d399" opacity="0.22" transform="translate(1039.4, 7.0) rotate(4) scale(1.06)"/>
+        <use href="#ic-pcb" color="#f59e0b" opacity="0.28" transform="translate(1138.7, 24.0) rotate(-7) scale(0.76)"/>
       </g>
     </g>
 
     <g class="scroll-right-2">
       <g>
-        <use href="#ic-iot" color="#a78bfa" opacity="0.31" transform="translate(18.0, 72.0) rotate(16) scale(1.16)"/>
-        <use href="#ic-robot" color="#34d399" opacity="0.36" transform="translate(123.0, 89.0) rotate(5) scale(0.83)"/>
-        <use href="#ic-pcb" color="#00d4ff" opacity="0.20" transform="translate(228.0, 82.0) rotate(-6) scale(1.05)"/>
-        <use href="#ic-iot" color="#a78bfa" opacity="0.26" transform="translate(333.0, 75.0) rotate(-17) scale(0.72)"/>
-        <use href="#ic-robot" color="#34d399" opacity="0.31" transform="translate(412.0, 92.0) rotate(12) scale(0.94)"/>
-        <use href="#ic-pcb" color="#00d4ff" opacity="0.36" transform="translate(517.0, 85.0) rotate(1) scale(1.16)"/>
-        <use href="#ic-iot" color="#a78bfa" opacity="0.20" transform="translate(622.0, 78.0) rotate(-10) scale(0.83)"/>
-        <use href="#ic-robot" color="#34d399" opacity="0.26" transform="translate(727.0, 71.0) rotate(19) scale(1.05)"/>
-        <use href="#ic-pcb" color="#00d4ff" opacity="0.31" transform="translate(832.0, 88.0) rotate(8) scale(0.72)"/>
-        <use href="#ic-iot" color="#a78bfa" opacity="0.36" transform="translate(937.0, 81.0) rotate(-3) scale(0.94)"/>
-        <use href="#ic-robot" color="#34d399" opacity="0.20" transform="translate(1016.0, 74.0) rotate(-14) scale(1.16)"/>
-        <use href="#ic-pcb" color="#00d4ff" opacity="0.26" transform="translate(1121.0, 91.0) rotate(15) scale(0.83)"/>
+        <use href="#ic-sensor" color="#00e5ff" opacity="0.33" transform="translate(14.0, 83.0) rotate(16) scale(1.16)"/>
+        <use href="#ic-dip" color="#22d3ee" opacity="0.39" transform="translate(113.3, 78.0) rotate(5) scale(0.86)"/>
+        <use href="#ic-cap" color="#10b981" opacity="0.22" transform="translate(212.6, 73.0) rotate(-6) scale(1.06)"/>
+        <use href="#ic-pcb" color="#00e5ff" opacity="0.28" transform="translate(287.9, 68.0) rotate(-17) scale(0.76)"/>
+        <use href="#ic-mcu" color="#22d3ee" opacity="0.33" transform="translate(387.2, 85.0) rotate(12) scale(0.96)"/>
+        <use href="#ic-resistor" color="#10b981" opacity="0.39" transform="translate(486.5, 80.0) rotate(1) scale(1.16)"/>
+        <use href="#ic-pwm" color="#00e5ff" opacity="0.22" transform="translate(585.8, 75.0) rotate(-10) scale(0.86)"/>
+        <use href="#ic-gear" color="#22d3ee" opacity="0.28" transform="translate(661.2, 70.0) rotate(19) scale(1.06)"/>
+        <use href="#ic-board" color="#10b981" opacity="0.33" transform="translate(760.5, 87.0) rotate(8) scale(0.76)"/>
+        <use href="#ic-led" color="#00e5ff" opacity="0.39" transform="translate(859.8, 82.0) rotate(-3) scale(0.96)"/>
+        <use href="#ic-sensor" color="#22d3ee" opacity="0.22" transform="translate(935.1, 77.0) rotate(-14) scale(1.16)"/>
+        <use href="#ic-dip" color="#10b981" opacity="0.28" transform="translate(1034.4, 72.0) rotate(15) scale(0.86)"/>
+        <use href="#ic-cap" color="#00e5ff" opacity="0.33" transform="translate(1133.7, 67.0) rotate(4) scale(1.06)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-iot" color="#a78bfa" opacity="0.31" transform="translate(18.0, 72.0) rotate(16) scale(1.16)"/>
-        <use href="#ic-robot" color="#34d399" opacity="0.36" transform="translate(123.0, 89.0) rotate(5) scale(0.83)"/>
-        <use href="#ic-pcb" color="#00d4ff" opacity="0.20" transform="translate(228.0, 82.0) rotate(-6) scale(1.05)"/>
-        <use href="#ic-iot" color="#a78bfa" opacity="0.26" transform="translate(333.0, 75.0) rotate(-17) scale(0.72)"/>
-        <use href="#ic-robot" color="#34d399" opacity="0.31" transform="translate(412.0, 92.0) rotate(12) scale(0.94)"/>
-        <use href="#ic-pcb" color="#00d4ff" opacity="0.36" transform="translate(517.0, 85.0) rotate(1) scale(1.16)"/>
-        <use href="#ic-iot" color="#a78bfa" opacity="0.20" transform="translate(622.0, 78.0) rotate(-10) scale(0.83)"/>
-        <use href="#ic-robot" color="#34d399" opacity="0.26" transform="translate(727.0, 71.0) rotate(19) scale(1.05)"/>
-        <use href="#ic-pcb" color="#00d4ff" opacity="0.31" transform="translate(832.0, 88.0) rotate(8) scale(0.72)"/>
-        <use href="#ic-iot" color="#a78bfa" opacity="0.36" transform="translate(937.0, 81.0) rotate(-3) scale(0.94)"/>
-        <use href="#ic-robot" color="#34d399" opacity="0.20" transform="translate(1016.0, 74.0) rotate(-14) scale(1.16)"/>
-        <use href="#ic-pcb" color="#00d4ff" opacity="0.26" transform="translate(1121.0, 91.0) rotate(15) scale(0.83)"/>
+        <use href="#ic-sensor" color="#00e5ff" opacity="0.33" transform="translate(14.0, 83.0) rotate(16) scale(1.16)"/>
+        <use href="#ic-dip" color="#22d3ee" opacity="0.39" transform="translate(113.3, 78.0) rotate(5) scale(0.86)"/>
+        <use href="#ic-cap" color="#10b981" opacity="0.22" transform="translate(212.6, 73.0) rotate(-6) scale(1.06)"/>
+        <use href="#ic-pcb" color="#00e5ff" opacity="0.28" transform="translate(287.9, 68.0) rotate(-17) scale(0.76)"/>
+        <use href="#ic-mcu" color="#22d3ee" opacity="0.33" transform="translate(387.2, 85.0) rotate(12) scale(0.96)"/>
+        <use href="#ic-resistor" color="#10b981" opacity="0.39" transform="translate(486.5, 80.0) rotate(1) scale(1.16)"/>
+        <use href="#ic-pwm" color="#00e5ff" opacity="0.22" transform="translate(585.8, 75.0) rotate(-10) scale(0.86)"/>
+        <use href="#ic-gear" color="#22d3ee" opacity="0.28" transform="translate(661.2, 70.0) rotate(19) scale(1.06)"/>
+        <use href="#ic-board" color="#10b981" opacity="0.33" transform="translate(760.5, 87.0) rotate(8) scale(0.76)"/>
+        <use href="#ic-led" color="#00e5ff" opacity="0.39" transform="translate(859.8, 82.0) rotate(-3) scale(0.96)"/>
+        <use href="#ic-sensor" color="#22d3ee" opacity="0.22" transform="translate(935.1, 77.0) rotate(-14) scale(1.16)"/>
+        <use href="#ic-dip" color="#10b981" opacity="0.28" transform="translate(1034.4, 72.0) rotate(15) scale(0.86)"/>
+        <use href="#ic-cap" color="#00e5ff" opacity="0.33" transform="translate(1133.7, 67.0) rotate(4) scale(1.06)"/>
       </g>
     </g>
 
     <g class="scroll-left-3">
       <g>
-        <use href="#ic-code" color="#38bdf8" opacity="0.36" transform="translate(37.0, 139.0) rotate(-13) scale(0.94)"/>
-        <use href="#ic-ai" color="#22d3ee" opacity="0.20" transform="translate(116.0, 156.0) rotate(16) scale(1.16)"/>
-        <use href="#ic-cloud" color="#818cf8" opacity="0.26" transform="translate(221.0, 149.0) rotate(5) scale(0.83)"/>
-        <use href="#ic-code" color="#38bdf8" opacity="0.31" transform="translate(326.0, 142.0) rotate(-6) scale(1.05)"/>
-        <use href="#ic-ai" color="#22d3ee" opacity="0.36" transform="translate(431.0, 159.0) rotate(-17) scale(0.72)"/>
-        <use href="#ic-cloud" color="#818cf8" opacity="0.20" transform="translate(536.0, 152.0) rotate(12) scale(0.94)"/>
-        <use href="#ic-code" color="#38bdf8" opacity="0.26" transform="translate(615.0, 145.0) rotate(1) scale(1.16)"/>
-        <use href="#ic-ai" color="#22d3ee" opacity="0.31" transform="translate(720.0, 138.0) rotate(-10) scale(0.83)"/>
-        <use href="#ic-cloud" color="#818cf8" opacity="0.36" transform="translate(825.0, 155.0) rotate(19) scale(1.05)"/>
-        <use href="#ic-code" color="#38bdf8" opacity="0.20" transform="translate(930.0, 148.0) rotate(8) scale(0.72)"/>
-        <use href="#ic-ai" color="#22d3ee" opacity="0.26" transform="translate(1035.0, 141.0) rotate(-3) scale(0.94)"/>
-        <use href="#ic-cloud" color="#818cf8" opacity="0.31" transform="translate(1114.0, 158.0) rotate(-14) scale(1.16)"/>
+        <use href="#ic-led" color="#34d399" opacity="0.39" transform="translate(33.0, 148.0) rotate(-13) scale(0.96)"/>
+        <use href="#ic-sensor" color="#f59e0b" opacity="0.22" transform="translate(108.3, 143.0) rotate(16) scale(1.16)"/>
+        <use href="#ic-dip" color="#6ee7b7" opacity="0.28" transform="translate(207.6, 138.0) rotate(5) scale(0.86)"/>
+        <use href="#ic-cap" color="#34d399" opacity="0.33" transform="translate(306.9, 133.0) rotate(-6) scale(1.06)"/>
+        <use href="#ic-pcb" color="#f59e0b" opacity="0.39" transform="translate(382.2, 150.0) rotate(-17) scale(0.76)"/>
+        <use href="#ic-mcu" color="#6ee7b7" opacity="0.22" transform="translate(481.5, 145.0) rotate(12) scale(0.96)"/>
+        <use href="#ic-resistor" color="#34d399" opacity="0.28" transform="translate(580.8, 140.0) rotate(1) scale(1.16)"/>
+        <use href="#ic-pwm" color="#f59e0b" opacity="0.33" transform="translate(656.2, 135.0) rotate(-10) scale(0.86)"/>
+        <use href="#ic-gear" color="#6ee7b7" opacity="0.39" transform="translate(755.5, 152.0) rotate(19) scale(1.06)"/>
+        <use href="#ic-board" color="#34d399" opacity="0.22" transform="translate(854.8, 147.0) rotate(8) scale(0.76)"/>
+        <use href="#ic-led" color="#f59e0b" opacity="0.28" transform="translate(954.1, 142.0) rotate(-3) scale(0.96)"/>
+        <use href="#ic-sensor" color="#6ee7b7" opacity="0.33" transform="translate(1029.4, 137.0) rotate(-14) scale(1.16)"/>
+        <use href="#ic-dip" color="#34d399" opacity="0.39" transform="translate(1128.7, 132.0) rotate(15) scale(0.86)"/>
       </g>
       <g transform="translate(1200, 0)">
-        <use href="#ic-code" color="#38bdf8" opacity="0.36" transform="translate(37.0, 139.0) rotate(-13) scale(0.94)"/>
-        <use href="#ic-ai" color="#22d3ee" opacity="0.20" transform="translate(116.0, 156.0) rotate(16) scale(1.16)"/>
-        <use href="#ic-cloud" color="#818cf8" opacity="0.26" transform="translate(221.0, 149.0) rotate(5) scale(0.83)"/>
-        <use href="#ic-code" color="#38bdf8" opacity="0.31" transform="translate(326.0, 142.0) rotate(-6) scale(1.05)"/>
-        <use href="#ic-ai" color="#22d3ee" opacity="0.36" transform="translate(431.0, 159.0) rotate(-17) scale(0.72)"/>
-        <use href="#ic-cloud" color="#818cf8" opacity="0.20" transform="translate(536.0, 152.0) rotate(12) scale(0.94)"/>
-        <use href="#ic-code" color="#38bdf8" opacity="0.26" transform="translate(615.0, 145.0) rotate(1) scale(1.16)"/>
-        <use href="#ic-ai" color="#22d3ee" opacity="0.31" transform="translate(720.0, 138.0) rotate(-10) scale(0.83)"/>
-        <use href="#ic-cloud" color="#818cf8" opacity="0.36" transform="translate(825.0, 155.0) rotate(19) scale(1.05)"/>
-        <use href="#ic-code" color="#38bdf8" opacity="0.20" transform="translate(930.0, 148.0) rotate(8) scale(0.72)"/>
-        <use href="#ic-ai" color="#22d3ee" opacity="0.26" transform="translate(1035.0, 141.0) rotate(-3) scale(0.94)"/>
-        <use href="#ic-cloud" color="#818cf8" opacity="0.31" transform="translate(1114.0, 158.0) rotate(-14) scale(1.16)"/>
+        <use href="#ic-led" color="#34d399" opacity="0.39" transform="translate(33.0, 148.0) rotate(-13) scale(0.96)"/>
+        <use href="#ic-sensor" color="#f59e0b" opacity="0.22" transform="translate(108.3, 143.0) rotate(16) scale(1.16)"/>
+        <use href="#ic-dip" color="#6ee7b7" opacity="0.28" transform="translate(207.6, 138.0) rotate(5) scale(0.86)"/>
+        <use href="#ic-cap" color="#34d399" opacity="0.33" transform="translate(306.9, 133.0) rotate(-6) scale(1.06)"/>
+        <use href="#ic-pcb" color="#f59e0b" opacity="0.39" transform="translate(382.2, 150.0) rotate(-17) scale(0.76)"/>
+        <use href="#ic-mcu" color="#6ee7b7" opacity="0.22" transform="translate(481.5, 145.0) rotate(12) scale(0.96)"/>
+        <use href="#ic-resistor" color="#34d399" opacity="0.28" transform="translate(580.8, 140.0) rotate(1) scale(1.16)"/>
+        <use href="#ic-pwm" color="#f59e0b" opacity="0.33" transform="translate(656.2, 135.0) rotate(-10) scale(0.86)"/>
+        <use href="#ic-gear" color="#6ee7b7" opacity="0.39" transform="translate(755.5, 152.0) rotate(19) scale(1.06)"/>
+        <use href="#ic-board" color="#34d399" opacity="0.22" transform="translate(854.8, 147.0) rotate(8) scale(0.76)"/>
+        <use href="#ic-led" color="#f59e0b" opacity="0.28" transform="translate(954.1, 142.0) rotate(-3) scale(0.96)"/>
+        <use href="#ic-sensor" color="#6ee7b7" opacity="0.33" transform="translate(1029.4, 137.0) rotate(-14) scale(1.16)"/>
+        <use href="#ic-dip" color="#34d399" opacity="0.39" transform="translate(1128.7, 132.0) rotate(15) scale(0.86)"/>
+      </g>
+    </g>
+
+    <g class="scroll-right-1">
+      <g>
+        <use href="#ic-board" color="#10b981" opacity="0.22" transform="translate(28.0, 213.0) rotate(-2) scale(0.76)"/>
+        <use href="#ic-led" color="#00e5ff" opacity="0.28" transform="translate(103.3, 208.0) rotate(-13) scale(0.96)"/>
+        <use href="#ic-sensor" color="#22d3ee" opacity="0.33" transform="translate(202.6, 203.0) rotate(16) scale(1.16)"/>
+        <use href="#ic-dip" color="#10b981" opacity="0.39" transform="translate(301.9, 198.0) rotate(5) scale(0.86)"/>
+        <use href="#ic-cap" color="#00e5ff" opacity="0.22" transform="translate(401.2, 215.0) rotate(-6) scale(1.06)"/>
+        <use href="#ic-pcb" color="#22d3ee" opacity="0.28" transform="translate(476.5, 210.0) rotate(-17) scale(0.76)"/>
+        <use href="#ic-mcu" color="#10b981" opacity="0.33" transform="translate(575.8, 205.0) rotate(12) scale(0.96)"/>
+        <use href="#ic-resistor" color="#00e5ff" opacity="0.39" transform="translate(675.2, 200.0) rotate(1) scale(1.16)"/>
+        <use href="#ic-pwm" color="#22d3ee" opacity="0.22" transform="translate(750.5, 195.0) rotate(-10) scale(0.86)"/>
+        <use href="#ic-gear" color="#10b981" opacity="0.28" transform="translate(849.8, 212.0) rotate(19) scale(1.06)"/>
+        <use href="#ic-board" color="#00e5ff" opacity="0.33" transform="translate(949.1, 207.0) rotate(8) scale(0.76)"/>
+        <use href="#ic-led" color="#22d3ee" opacity="0.39" transform="translate(1048.4, 202.0) rotate(-3) scale(0.96)"/>
+        <use href="#ic-sensor" color="#10b981" opacity="0.22" transform="translate(1123.7, 197.0) rotate(-14) scale(1.16)"/>
+      </g>
+      <g transform="translate(1200, 0)">
+        <use href="#ic-board" color="#10b981" opacity="0.22" transform="translate(28.0, 213.0) rotate(-2) scale(0.76)"/>
+        <use href="#ic-led" color="#00e5ff" opacity="0.28" transform="translate(103.3, 208.0) rotate(-13) scale(0.96)"/>
+        <use href="#ic-sensor" color="#22d3ee" opacity="0.33" transform="translate(202.6, 203.0) rotate(16) scale(1.16)"/>
+        <use href="#ic-dip" color="#10b981" opacity="0.39" transform="translate(301.9, 198.0) rotate(5) scale(0.86)"/>
+        <use href="#ic-cap" color="#00e5ff" opacity="0.22" transform="translate(401.2, 215.0) rotate(-6) scale(1.06)"/>
+        <use href="#ic-pcb" color="#22d3ee" opacity="0.28" transform="translate(476.5, 210.0) rotate(-17) scale(0.76)"/>
+        <use href="#ic-mcu" color="#10b981" opacity="0.33" transform="translate(575.8, 205.0) rotate(12) scale(0.96)"/>
+        <use href="#ic-resistor" color="#00e5ff" opacity="0.39" transform="translate(675.2, 200.0) rotate(1) scale(1.16)"/>
+        <use href="#ic-pwm" color="#22d3ee" opacity="0.22" transform="translate(750.5, 195.0) rotate(-10) scale(0.86)"/>
+        <use href="#ic-gear" color="#10b981" opacity="0.28" transform="translate(849.8, 212.0) rotate(19) scale(1.06)"/>
+        <use href="#ic-board" color="#00e5ff" opacity="0.33" transform="translate(949.1, 207.0) rotate(8) scale(0.76)"/>
+        <use href="#ic-led" color="#22d3ee" opacity="0.39" transform="translate(1048.4, 202.0) rotate(-3) scale(0.96)"/>
+        <use href="#ic-sensor" color="#10b981" opacity="0.22" transform="translate(1123.7, 197.0) rotate(-14) scale(1.16)"/>
       </g>
     </g>
 
@@ -243,13 +285,13 @@
     <!-- Foreground Content -->
     
     <g transform="translate(600, 98)">
-      <rect x="-450" y="-60" width="900" height="120" rx="18" fill="#070b14" fill-opacity="0.82" stroke="url(#accentGrad)" stroke-opacity="0.58" stroke-width="1.6"/>
-      <text x="0" y="-8" text-anchor="middle" fill="#ffffff" font-size="29" font-weight="800" letter-spacing="1.8" class="f-title">LET'S BUILD SOMETHING SMART TOGETHER</text>
-      <text x="0" y="32" text-anchor="middle" fill="#38bdf8" font-size="17.5" font-weight="700" letter-spacing="2" class="f-mono">OPEN FOR COLLABORATION  •  IoT  •  AI  •  FULL-STACK WEB</text>
+      <rect x="-460" y="-60" width="920" height="120" rx="18" fill="#040d0b" fill-opacity="0.84" stroke="url(#accentGrad)" stroke-opacity="0.6" stroke-width="1.6"/>
+      <text x="0" y="-8" text-anchor="middle" fill="#ffffff" font-size="29" font-weight="800" letter-spacing="1.8" class="f-title">BUILDING RELIABLE EMBEDDED HARDWARE</text>
+      <text x="0" y="32" text-anchor="middle" fill="#34d399" font-size="17.5" font-weight="700" letter-spacing="2" class="f-mono">MICROCONTROLLER  •  FIRMWARE  •  RTOS  •  PCB DESIGN</text>
     </g>
 
   </g>
 
-  <!-- Crisp Glowing Outer Border -->
-  <rect x="1" y="1" width="1198" height="194" rx="18" fill="none" stroke="url(#accentGrad)" stroke-opacity="0.38" stroke-width="1.5"/>
+  <!-- Crisp Glowing PCB Border -->
+  <rect x="1" y="1" width="1198" height="194" rx="18" fill="none" stroke="url(#accentGrad)" stroke-opacity="0.45" stroke-width="1.6"/>
 </svg>
