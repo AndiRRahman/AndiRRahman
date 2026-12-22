@@ -1,0 +1,323 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#091628"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.08"/>
+      <stop offset="70%" stop-color="#070b14" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#04070e" stop-opacity="0.55"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.4"/>
+    </pattern>
+    <clipPath id="panelClip">
+      <rect width="1200" height="340" rx="18"/>
+    </clipPath>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    
+    <!-- Microcontroller IC Chip -->
+    <g id="ic-mcu" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="8" y="8" width="24" height="24" rx="3"/>
+      <rect x="14" y="14" width="12" height="12" rx="1.5"/>
+      <line x1="14" y1="2" x2="14" y2="8"/><line x1="20" y1="2" x2="20" y2="8"/><line x1="26" y1="2" x2="26" y2="8"/>
+      <line x1="14" y1="32" x2="14" y2="38"/><line x1="20" y1="32" x2="20" y2="38"/><line x1="26" y1="32" x2="26" y2="38"/>
+      <line x1="2" y1="14" x2="8" y2="14"/><line x1="2" y1="20" x2="8" y2="20"/><line x1="2" y1="26" x2="8" y2="26"/>
+      <line x1="32" y1="14" x2="38" y2="14"/><line x1="32" y1="20" x2="38" y2="20"/><line x1="32" y1="26" x2="38" y2="26"/>
+    </g>
+
+    <!-- IoT Wireless & Nodes -->
+    <g id="ic-iot" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M 8 16 A 16 16 0 0 1 32 16"/>
+      <path d="M 13 21 A 10 10 0 0 1 27 21"/>
+      <circle cx="20" cy="26" r="3" fill="currentColor"/>
+      <line x1="20" y1="29" x2="10" y2="36"/>
+      <line x1="20" y1="29" x2="30" y2="36"/>
+      <circle cx="10" cy="36" r="2.2" fill="currentColor"/>
+      <circle cx="30" cy="36" r="2.2" fill="currentColor"/>
+    </g>
+
+    <!-- Artificial Intelligence Neural Network -->
+    <g id="ic-ai" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+      <line x1="7" y1="12" x2="20" y2="7"/><line x1="7" y1="12" x2="20" y2="20"/><line x1="7" y1="12" x2="20" y2="33"/>
+      <line x1="7" y1="28" x2="20" y2="7"/><line x1="7" y1="28" x2="20" y2="20"/><line x1="7" y1="28" x2="20" y2="33"/>
+      <line x1="20" y1="7" x2="33" y2="14"/><line x1="20" y1="20" x2="33" y2="14"/><line x1="20" y1="33" x2="33" y2="14"/>
+      <line x1="20" y1="7" x2="33" y2="26"/><line x1="20" y1="20" x2="33" y2="26"/><line x1="20" y1="33" x2="33" y2="26"/>
+      <circle cx="7" cy="12" r="2.8" fill="currentColor"/><circle cx="7" cy="28" r="2.8" fill="currentColor"/>
+      <circle cx="20" cy="7" r="2.8" fill="currentColor"/><circle cx="20" cy="20" r="3" fill="currentColor"/><circle cx="20" cy="33" r="2.8" fill="currentColor"/>
+      <circle cx="33" cy="14" r="2.8" fill="currentColor"/><circle cx="33" cy="26" r="2.8" fill="currentColor"/>
+    </g>
+
+    <!-- Web Browser </> -->
+    <g id="ic-web" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="6" width="34" height="28" rx="4"/>
+      <line x1="3" y1="13" x2="37" y2="13"/>
+      <polyline points="15,19 10,24 15,29"/>
+      <polyline points="25,19 30,24 25,29"/>
+      <line x1="22" y1="18" x2="18" y2="30"/>
+    </g>
+
+    <!-- Robot / Automation -->
+    <g id="ic-robot" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="20" y1="4" x2="20" y2="10"/>
+      <circle cx="20" cy="3" r="1.8" fill="currentColor"/>
+      <rect x="7" y="10" width="26" height="22" rx="5"/>
+      <circle cx="15" cy="19" r="2.2" fill="currentColor"/>
+      <circle cx="25" cy="19" r="2.2" fill="currentColor"/>
+      <line x1="14" y1="26" x2="26" y2="26"/>
+      <line x1="3" y1="18" x2="7" y2="18"/><line x1="33" y1="18" x2="37" y2="18"/>
+    </g>
+
+    <!-- Cloud IoT -->
+    <g id="ic-cloud" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 11 29 H 30 A 6 6 0 0 0 31 17 A 9 9 0 0 0 14 14 A 7 7 0 0 0 11 29 Z"/>
+      <line x1="20" y1="29" x2="20" y2="36"/>
+      <circle cx="20" cy="36" r="2" fill="currentColor"/>
+    </g>
+
+    <!-- Sensor / Radar -->
+    <g id="ic-sensor" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <circle cx="20" cy="20" r="15" stroke-dasharray="4 4"/>
+      <circle cx="20" cy="20" r="9"/>
+      <circle cx="20" cy="20" r="3" fill="currentColor"/>
+      <line x1="20" y1="20" x2="31" y2="11"/>
+    </g>
+
+    <!-- Circuit / Board Trace -->
+    <g id="ic-pcb" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="7" cy="10" r="3"/>
+      <circle cx="33" cy="30" r="3"/>
+      <circle cx="33" cy="10" r="3"/>
+      <polyline points="10,10 18,10 24,18 24,30 30,30"/>
+      <polyline points="20,14 25,10 30,10"/>
+    </g>
+
+    <!-- Code Brackets { } -->
+    <g id="ic-code" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 14 8 C 10 8 10 12 10 16 C 10 18 8 20 6 20 C 8 20 10 22 10 24 C 10 28 10 32 14 32"/>
+      <path d="M 26 8 C 30 8 30 12 30 16 C 30 18 32 20 34 20 C 32 20 30 22 30 24 C 30 28 30 32 26 32"/>
+      <circle cx="20" cy="20" r="2" fill="currentColor"/>
+    </g>
+
+    <style>
+      
+      .scroll-left-1  { animation: scrollLeft 28s linear infinite; }
+      .scroll-left-2  { animation: scrollLeft 36s linear infinite; }
+      .scroll-left-3  { animation: scrollLeft 44s linear infinite; }
+      .scroll-right-1 { animation: scrollRight 30s linear infinite; }
+      .scroll-right-2 { animation: scrollRight 38s linear infinite; }
+      .scroll-right-3 { animation: scrollRight 46s linear infinite; }
+      @keyframes scrollLeft {
+        0%   { transform: translateX(0px); }
+        100% { transform: translateX(-1200px); }
+      }
+      @keyframes scrollRight {
+        0%   { transform: translateX(-1200px); }
+        100% { transform: translateX(0px); }
+      }
+      .pulse { animation: pulseAnim 2.8s ease-in-out infinite; }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 0.5; }
+        50%      { opacity: 1; }
+      }
+      .f-title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; }
+      .f-sans  { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .f-mono  { font-family: 'Fira Code', 'Consolas', 'Courier New', monospace; }
+
+    </style>
+  </defs>
+
+  <g clip-path="url(#panelClip)">
+    <!-- Base Dark Tech Canvas -->
+    <rect width="1200" height="340" fill="url(#bgGrad)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+
+    <!-- DENSE ANIMATED MOVING ICON BACKGROUND -->
+    
+    <g class="scroll-left-1">
+      <g>
+        <use href="#ic-iot" color="#38bdf8" opacity="0.26" transform="translate(25.0, 9.0) rotate(-15) scale(0.83)"/>
+        <use href="#ic-robot" color="#22d3ee" opacity="0.31" transform="translate(130.0, 2.0) rotate(14) scale(1.05)"/>
+        <use href="#ic-pcb" color="#818cf8" opacity="0.36" transform="translate(235.0, 19.0) rotate(3) scale(0.72)"/>
+        <use href="#ic-iot" color="#38bdf8" opacity="0.20" transform="translate(314.0, 12.0) rotate(-8) scale(0.94)"/>
+        <use href="#ic-robot" color="#22d3ee" opacity="0.26" transform="translate(419.0, 5.0) rotate(-19) scale(1.16)"/>
+        <use href="#ic-pcb" color="#818cf8" opacity="0.31" transform="translate(524.0, 22.0) rotate(10) scale(0.83)"/>
+        <use href="#ic-iot" color="#38bdf8" opacity="0.36" transform="translate(629.0, 15.0) rotate(-1) scale(1.05)"/>
+        <use href="#ic-robot" color="#22d3ee" opacity="0.20" transform="translate(734.0, 8.0) rotate(-12) scale(0.72)"/>
+        <use href="#ic-pcb" color="#818cf8" opacity="0.26" transform="translate(813.0, 25.0) rotate(17) scale(0.94)"/>
+        <use href="#ic-iot" color="#38bdf8" opacity="0.31" transform="translate(918.0, 18.0) rotate(6) scale(1.16)"/>
+        <use href="#ic-robot" color="#22d3ee" opacity="0.36" transform="translate(1023.0, 11.0) rotate(-5) scale(0.83)"/>
+        <use href="#ic-pcb" color="#818cf8" opacity="0.20" transform="translate(1128.0, 4.0) rotate(-16) scale(1.05)"/>
+      </g>
+      <g transform="translate(1200, 0)">
+        <use href="#ic-iot" color="#38bdf8" opacity="0.26" transform="translate(25.0, 9.0) rotate(-15) scale(0.83)"/>
+        <use href="#ic-robot" color="#22d3ee" opacity="0.31" transform="translate(130.0, 2.0) rotate(14) scale(1.05)"/>
+        <use href="#ic-pcb" color="#818cf8" opacity="0.36" transform="translate(235.0, 19.0) rotate(3) scale(0.72)"/>
+        <use href="#ic-iot" color="#38bdf8" opacity="0.20" transform="translate(314.0, 12.0) rotate(-8) scale(0.94)"/>
+        <use href="#ic-robot" color="#22d3ee" opacity="0.26" transform="translate(419.0, 5.0) rotate(-19) scale(1.16)"/>
+        <use href="#ic-pcb" color="#818cf8" opacity="0.31" transform="translate(524.0, 22.0) rotate(10) scale(0.83)"/>
+        <use href="#ic-iot" color="#38bdf8" opacity="0.36" transform="translate(629.0, 15.0) rotate(-1) scale(1.05)"/>
+        <use href="#ic-robot" color="#22d3ee" opacity="0.20" transform="translate(734.0, 8.0) rotate(-12) scale(0.72)"/>
+        <use href="#ic-pcb" color="#818cf8" opacity="0.26" transform="translate(813.0, 25.0) rotate(17) scale(0.94)"/>
+        <use href="#ic-iot" color="#38bdf8" opacity="0.31" transform="translate(918.0, 18.0) rotate(6) scale(1.16)"/>
+        <use href="#ic-robot" color="#22d3ee" opacity="0.36" transform="translate(1023.0, 11.0) rotate(-5) scale(0.83)"/>
+        <use href="#ic-pcb" color="#818cf8" opacity="0.20" transform="translate(1128.0, 4.0) rotate(-16) scale(1.05)"/>
+      </g>
+    </g>
+
+    <g class="scroll-right-2">
+      <g>
+        <use href="#ic-code" color="#00d4ff" opacity="0.31" transform="translate(18.0, 76.0) rotate(-4) scale(1.16)"/>
+        <use href="#ic-ai" color="#a78bfa" opacity="0.36" transform="translate(123.0, 93.0) rotate(-15) scale(0.83)"/>
+        <use href="#ic-cloud" color="#34d399" opacity="0.20" transform="translate(228.0, 86.0) rotate(14) scale(1.05)"/>
+        <use href="#ic-code" color="#00d4ff" opacity="0.26" transform="translate(333.0, 79.0) rotate(3) scale(0.72)"/>
+        <use href="#ic-ai" color="#a78bfa" opacity="0.31" transform="translate(412.0, 72.0) rotate(-8) scale(0.94)"/>
+        <use href="#ic-cloud" color="#34d399" opacity="0.36" transform="translate(517.0, 89.0) rotate(-19) scale(1.16)"/>
+        <use href="#ic-code" color="#00d4ff" opacity="0.20" transform="translate(622.0, 82.0) rotate(10) scale(0.83)"/>
+        <use href="#ic-ai" color="#a78bfa" opacity="0.26" transform="translate(727.0, 75.0) rotate(-1) scale(1.05)"/>
+        <use href="#ic-cloud" color="#34d399" opacity="0.31" transform="translate(832.0, 92.0) rotate(-12) scale(0.72)"/>
+        <use href="#ic-code" color="#00d4ff" opacity="0.36" transform="translate(937.0, 85.0) rotate(17) scale(0.94)"/>
+        <use href="#ic-ai" color="#a78bfa" opacity="0.20" transform="translate(1016.0, 78.0) rotate(6) scale(1.16)"/>
+        <use href="#ic-cloud" color="#34d399" opacity="0.26" transform="translate(1121.0, 71.0) rotate(-5) scale(0.83)"/>
+      </g>
+      <g transform="translate(1200, 0)">
+        <use href="#ic-code" color="#00d4ff" opacity="0.31" transform="translate(18.0, 76.0) rotate(-4) scale(1.16)"/>
+        <use href="#ic-ai" color="#a78bfa" opacity="0.36" transform="translate(123.0, 93.0) rotate(-15) scale(0.83)"/>
+        <use href="#ic-cloud" color="#34d399" opacity="0.20" transform="translate(228.0, 86.0) rotate(14) scale(1.05)"/>
+        <use href="#ic-code" color="#00d4ff" opacity="0.26" transform="translate(333.0, 79.0) rotate(3) scale(0.72)"/>
+        <use href="#ic-ai" color="#a78bfa" opacity="0.31" transform="translate(412.0, 72.0) rotate(-8) scale(0.94)"/>
+        <use href="#ic-cloud" color="#34d399" opacity="0.36" transform="translate(517.0, 89.0) rotate(-19) scale(1.16)"/>
+        <use href="#ic-code" color="#00d4ff" opacity="0.20" transform="translate(622.0, 82.0) rotate(10) scale(0.83)"/>
+        <use href="#ic-ai" color="#a78bfa" opacity="0.26" transform="translate(727.0, 75.0) rotate(-1) scale(1.05)"/>
+        <use href="#ic-cloud" color="#34d399" opacity="0.31" transform="translate(832.0, 92.0) rotate(-12) scale(0.72)"/>
+        <use href="#ic-code" color="#00d4ff" opacity="0.36" transform="translate(937.0, 85.0) rotate(17) scale(0.94)"/>
+        <use href="#ic-ai" color="#a78bfa" opacity="0.20" transform="translate(1016.0, 78.0) rotate(6) scale(1.16)"/>
+        <use href="#ic-cloud" color="#34d399" opacity="0.26" transform="translate(1121.0, 71.0) rotate(-5) scale(0.83)"/>
+      </g>
+    </g>
+
+    <g class="scroll-left-3">
+      <g>
+        <use href="#ic-sensor" color="#818cf8" opacity="0.36" transform="translate(37.0, 143.0) rotate(7) scale(0.94)"/>
+        <use href="#ic-mcu" color="#38bdf8" opacity="0.20" transform="translate(116.0, 160.0) rotate(-4) scale(1.16)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.26" transform="translate(221.0, 153.0) rotate(-15) scale(0.83)"/>
+        <use href="#ic-sensor" color="#818cf8" opacity="0.31" transform="translate(326.0, 146.0) rotate(14) scale(1.05)"/>
+        <use href="#ic-mcu" color="#38bdf8" opacity="0.36" transform="translate(431.0, 139.0) rotate(3) scale(0.72)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.20" transform="translate(536.0, 156.0) rotate(-8) scale(0.94)"/>
+        <use href="#ic-sensor" color="#818cf8" opacity="0.26" transform="translate(615.0, 149.0) rotate(-19) scale(1.16)"/>
+        <use href="#ic-mcu" color="#38bdf8" opacity="0.31" transform="translate(720.0, 142.0) rotate(10) scale(0.83)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.36" transform="translate(825.0, 159.0) rotate(-1) scale(1.05)"/>
+        <use href="#ic-sensor" color="#818cf8" opacity="0.20" transform="translate(930.0, 152.0) rotate(-12) scale(0.72)"/>
+        <use href="#ic-mcu" color="#38bdf8" opacity="0.26" transform="translate(1035.0, 145.0) rotate(17) scale(0.94)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.31" transform="translate(1114.0, 138.0) rotate(6) scale(1.16)"/>
+      </g>
+      <g transform="translate(1200, 0)">
+        <use href="#ic-sensor" color="#818cf8" opacity="0.36" transform="translate(37.0, 143.0) rotate(7) scale(0.94)"/>
+        <use href="#ic-mcu" color="#38bdf8" opacity="0.20" transform="translate(116.0, 160.0) rotate(-4) scale(1.16)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.26" transform="translate(221.0, 153.0) rotate(-15) scale(0.83)"/>
+        <use href="#ic-sensor" color="#818cf8" opacity="0.31" transform="translate(326.0, 146.0) rotate(14) scale(1.05)"/>
+        <use href="#ic-mcu" color="#38bdf8" opacity="0.36" transform="translate(431.0, 139.0) rotate(3) scale(0.72)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.20" transform="translate(536.0, 156.0) rotate(-8) scale(0.94)"/>
+        <use href="#ic-sensor" color="#818cf8" opacity="0.26" transform="translate(615.0, 149.0) rotate(-19) scale(1.16)"/>
+        <use href="#ic-mcu" color="#38bdf8" opacity="0.31" transform="translate(720.0, 142.0) rotate(10) scale(0.83)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.36" transform="translate(825.0, 159.0) rotate(-1) scale(1.05)"/>
+        <use href="#ic-sensor" color="#818cf8" opacity="0.20" transform="translate(930.0, 152.0) rotate(-12) scale(0.72)"/>
+        <use href="#ic-mcu" color="#38bdf8" opacity="0.26" transform="translate(1035.0, 145.0) rotate(17) scale(0.94)"/>
+        <use href="#ic-web" color="#22d3ee" opacity="0.31" transform="translate(1114.0, 138.0) rotate(6) scale(1.16)"/>
+      </g>
+    </g>
+
+    <g class="scroll-right-1">
+      <g>
+        <use href="#ic-robot" color="#34d399" opacity="0.20" transform="translate(30.0, 210.0) rotate(18) scale(0.72)"/>
+        <use href="#ic-pcb" color="#00d4ff" opacity="0.26" transform="translate(135.0, 227.0) rotate(7) scale(0.94)"/>
+        <use href="#ic-iot" color="#a78bfa" opacity="0.31" transform="translate(214.0, 220.0) rotate(-4) scale(1.16)"/>
+        <use href="#ic-robot" color="#34d399" opacity="0.36" transform="translate(319.0, 213.0) rotate(-15) scale(0.83)"/>
+        <use href="#ic-pcb" color="#00d4ff" opacity="0.20" transform="translate(424.0, 206.0) rotate(14) scale(1.05)"/>
+        <use href="#ic-iot" color="#a78bfa" opacity="0.26" transform="translate(529.0, 223.0) rotate(3) scale(0.72)"/>
+        <use href="#ic-robot" color="#34d399" opacity="0.31" transform="translate(634.0, 216.0) rotate(-8) scale(0.94)"/>
+        <use href="#ic-pcb" color="#00d4ff" opacity="0.36" transform="translate(713.0, 209.0) rotate(-19) scale(1.16)"/>
+        <use href="#ic-iot" color="#a78bfa" opacity="0.20" transform="translate(818.0, 226.0) rotate(10) scale(0.83)"/>
+        <use href="#ic-robot" color="#34d399" opacity="0.26" transform="translate(923.0, 219.0) rotate(-1) scale(1.05)"/>
+        <use href="#ic-pcb" color="#00d4ff" opacity="0.31" transform="translate(1028.0, 212.0) rotate(-12) scale(0.72)"/>
+        <use href="#ic-iot" color="#a78bfa" opacity="0.36" transform="translate(1133.0, 229.0) rotate(17) scale(0.94)"/>
+      </g>
+      <g transform="translate(1200, 0)">
+        <use href="#ic-robot" color="#34d399" opacity="0.20" transform="translate(30.0, 210.0) rotate(18) scale(0.72)"/>
+        <use href="#ic-pcb" color="#00d4ff" opacity="0.26" transform="translate(135.0, 227.0) rotate(7) scale(0.94)"/>
+        <use href="#ic-iot" color="#a78bfa" opacity="0.31" transform="translate(214.0, 220.0) rotate(-4) scale(1.16)"/>
+        <use href="#ic-robot" color="#34d399" opacity="0.36" transform="translate(319.0, 213.0) rotate(-15) scale(0.83)"/>
+        <use href="#ic-pcb" color="#00d4ff" opacity="0.20" transform="translate(424.0, 206.0) rotate(14) scale(1.05)"/>
+        <use href="#ic-iot" color="#a78bfa" opacity="0.26" transform="translate(529.0, 223.0) rotate(3) scale(0.72)"/>
+        <use href="#ic-robot" color="#34d399" opacity="0.31" transform="translate(634.0, 216.0) rotate(-8) scale(0.94)"/>
+        <use href="#ic-pcb" color="#00d4ff" opacity="0.36" transform="translate(713.0, 209.0) rotate(-19) scale(1.16)"/>
+        <use href="#ic-iot" color="#a78bfa" opacity="0.20" transform="translate(818.0, 226.0) rotate(10) scale(0.83)"/>
+        <use href="#ic-robot" color="#34d399" opacity="0.26" transform="translate(923.0, 219.0) rotate(-1) scale(1.05)"/>
+        <use href="#ic-pcb" color="#00d4ff" opacity="0.31" transform="translate(1028.0, 212.0) rotate(-12) scale(0.72)"/>
+        <use href="#ic-iot" color="#a78bfa" opacity="0.36" transform="translate(1133.0, 229.0) rotate(17) scale(0.94)"/>
+      </g>
+    </g>
+
+    <g class="scroll-left-2">
+      <g>
+        <use href="#ic-ai" color="#22d3ee" opacity="0.26" transform="translate(23.0, 277.0) rotate(-11) scale(1.05)"/>
+        <use href="#ic-cloud" color="#818cf8" opacity="0.31" transform="translate(128.0, 294.0) rotate(18) scale(0.72)"/>
+        <use href="#ic-code" color="#38bdf8" opacity="0.36" transform="translate(233.0, 287.0) rotate(7) scale(0.94)"/>
+        <use href="#ic-ai" color="#22d3ee" opacity="0.20" transform="translate(312.0, 280.0) rotate(-4) scale(1.16)"/>
+        <use href="#ic-cloud" color="#818cf8" opacity="0.26" transform="translate(417.0, 297.0) rotate(-15) scale(0.83)"/>
+        <use href="#ic-code" color="#38bdf8" opacity="0.31" transform="translate(522.0, 290.0) rotate(14) scale(1.05)"/>
+        <use href="#ic-ai" color="#22d3ee" opacity="0.36" transform="translate(627.0, 283.0) rotate(3) scale(0.72)"/>
+        <use href="#ic-cloud" color="#818cf8" opacity="0.20" transform="translate(732.0, 276.0) rotate(-8) scale(0.94)"/>
+        <use href="#ic-code" color="#38bdf8" opacity="0.26" transform="translate(837.0, 293.0) rotate(-19) scale(1.16)"/>
+        <use href="#ic-ai" color="#22d3ee" opacity="0.31" transform="translate(916.0, 286.0) rotate(10) scale(0.83)"/>
+        <use href="#ic-cloud" color="#818cf8" opacity="0.36" transform="translate(1021.0, 279.0) rotate(-1) scale(1.05)"/>
+        <use href="#ic-code" color="#38bdf8" opacity="0.20" transform="translate(1126.0, 296.0) rotate(-12) scale(0.72)"/>
+      </g>
+      <g transform="translate(1200, 0)">
+        <use href="#ic-ai" color="#22d3ee" opacity="0.26" transform="translate(23.0, 277.0) rotate(-11) scale(1.05)"/>
+        <use href="#ic-cloud" color="#818cf8" opacity="0.31" transform="translate(128.0, 294.0) rotate(18) scale(0.72)"/>
+        <use href="#ic-code" color="#38bdf8" opacity="0.36" transform="translate(233.0, 287.0) rotate(7) scale(0.94)"/>
+        <use href="#ic-ai" color="#22d3ee" opacity="0.20" transform="translate(312.0, 280.0) rotate(-4) scale(1.16)"/>
+        <use href="#ic-cloud" color="#818cf8" opacity="0.26" transform="translate(417.0, 297.0) rotate(-15) scale(0.83)"/>
+        <use href="#ic-code" color="#38bdf8" opacity="0.31" transform="translate(522.0, 290.0) rotate(14) scale(1.05)"/>
+        <use href="#ic-ai" color="#22d3ee" opacity="0.36" transform="translate(627.0, 283.0) rotate(3) scale(0.72)"/>
+        <use href="#ic-cloud" color="#818cf8" opacity="0.20" transform="translate(732.0, 276.0) rotate(-8) scale(0.94)"/>
+        <use href="#ic-code" color="#38bdf8" opacity="0.26" transform="translate(837.0, 293.0) rotate(-19) scale(1.16)"/>
+        <use href="#ic-ai" color="#22d3ee" opacity="0.31" transform="translate(916.0, 286.0) rotate(10) scale(0.83)"/>
+        <use href="#ic-cloud" color="#818cf8" opacity="0.36" transform="translate(1021.0, 279.0) rotate(-1) scale(1.05)"/>
+        <use href="#ic-code" color="#38bdf8" opacity="0.20" transform="translate(1126.0, 296.0) rotate(-12) scale(0.72)"/>
+      </g>
+    </g>
+
+    <!-- Subtle Vignette -->
+    <rect width="1200" height="340" fill="url(#vignette)"/>
+
+    <!-- Foreground Content -->
+    
+    <g transform="translate(600, 170)">
+      <rect x="-320" y="-102" width="640" height="204" rx="20" fill="#070b14" fill-opacity="0.78" stroke="url(#accentGrad)" stroke-width="1.6"/>
+      <rect x="-150" y="-78" width="300" height="26" rx="13" fill="#00d4ff" fill-opacity="0.14" stroke="#00d4ff" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="0" y="-61" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="2.2" class="f-mono">HARDWARE  ×  AI  ×  SOFTWARE</text>
+
+      <text x="0" y="-4" text-anchor="middle" fill="#ffffff" font-size="44" letter-spacing="3" class="f-title">ANDI R. RAHMAN</text>
+      <rect x="-160" y="14" width="320" height="3.5" rx="2" fill="url(#accentGrad)" filter="url(#glow)"/>
+
+      <text x="0" y="48" text-anchor="middle" fill="#e2e8f0" font-size="15" font-weight="600" letter-spacing="2" class="f-mono">MICROCONTROLLER  •  IoT  •  AI  •  WEBSITE</text>
+      <text x="0" y="78" text-anchor="middle" fill="#94a3b8" font-size="13" class="f-sans">Connecting the Physical World with Intelligent Digital Systems</text>
+    </g>
+
+  </g>
+
+  <!-- Crisp Glowing Outer Border -->
+  <rect x="1" y="1" width="1198" height="338" rx="18" fill="none" stroke="url(#accentGrad)" stroke-opacity="0.38" stroke-width="1.5"/>
+</svg>

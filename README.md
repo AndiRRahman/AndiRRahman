@@ -1,16 +1,15 @@
-<!-- Custom Futuristic Banner (Microcontroller, IoT, AI, Website) -->
+<!-- ==================== HERO SECTION (ANIMATED MOVING ICON BACKGROUND) ==================== -->
 <p align="center">
-  <img src="./assets/banner.svg" alt="Andi R. Rahman - Microcontroller, IoT, AI, Website" width="100%" />
+  <img src="./assets/bg-hero.svg" alt="Andi R. Rahman - Microcontroller, IoT, AI, Website" width="100%" />
 </p>
 
-<!-- Typing Animation -->
+<!-- Typing Animation & Live Profile Badges -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D4FF&center=true&vCenter=true&width=720&lines=Bridging+Hardware+and+Software;Building+Smart+IoT+Systems+%26+Microcontrollers;Exploring+Edge+AI+%26+Machine+Learning;Crafting+Modern+Web+Applications+%26+Dashboards" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=720&lines=Bridging+Hardware+and+Software;Building+Smart+IoT+Systems+%26+Microcontrollers;Exploring+Edge+AI+%26+Machine+Learning;Crafting+Modern+Web+Applications+%26+Dashboards" alt="Typing SVG" />
   </a>
 </p>
 
-<!-- Profile Badges -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AndiRRahman&label=Profile%20Views&color=00d4ff&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/AndiRRahman?tab=followers">
@@ -18,63 +17,18 @@
   </a>
 </p>
 
----
+<!-- ==================== ABOUT & CORE FOCUS (ANIMATED MOVING ICON BACKGROUND) ==================== -->
+<p align="center">
+  <img src="./assets/bg-about.svg" alt="About Me and Core Focus Areas" width="100%" />
+</p>
 
-### 👨‍💻 About Me
-
-I am a tech enthusiast and developer passionate about connecting the **physical world** with the **digital world**. I build end-to-end solutions—from wiring sensors on a **microcontroller**, streaming data via **IoT protocols**, analyzing it with **Artificial Intelligence**, to visualizing everything on a sleek **Web Dashboard**.
-
-- 🔭 Currently working on **Smart IoT & Edge AI Projects**
-- 🌱 Currently learning **TinyML, Cloud IoT Architecture, and Full-Stack Web Development**
-- 💡 Interested in **Embedded Systems, Automation, Computer Vision, and Modern Web Apps**
-- 📫 Reach me at: **your.email@example.com**
-
----
-
-### 🎯 Core Focus Areas
-
-| 🔌 Microcontroller | 🌐 Internet of Things (IoT) | 🤖 Artificial Intelligence | 💻 Website Development |
-| :--- | :--- | :--- | :--- |
-| ESP32, ESP8266, Arduino, STM32, Raspberry Pi | MQTT, HTTP/REST, WebSocket, LoRa, Smart Home | Machine Learning, Computer Vision, Edge AI / TinyML | Responsive Web Apps, Real-time IoT Dashboards, REST APIs |
-
----
-
-### 🛠️ Tech Stack & Icon Wall
+<!-- ==================== TECH STACK (ANIMATED MOVING ICON BACKGROUND) ==================== -->
+<p align="center">
+  <img src="./assets/bg-stack.svg" alt="Tech Stack and Ecosystem" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=arduino,cpp,c,raspberrypi,python,tensorflow,pytorch,opencv,html,css,js,ts,react,nextjs,tailwind,nodejs,firebase,supabase,docker,git,linux,vscode&perline=11&theme=dark" alt="Tech Stack Icons" />
-</p>
-
-#### 🔌 Embedded Systems & IoT
-<p align="left">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-  <img src="https://img.shields.io/badge/PlatformIO-FF7F00?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white" alt="MQTT" />
-  <img src="https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white" alt="Node-RED" />
-</p>
-
-#### 🤖 Artificial Intelligence & Data
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
-</p>
-
-#### 💻 Web Development
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
 
 ---
@@ -124,7 +78,7 @@ I am a tech enthusiast and developer passionate about connecting the **physical 
   </a>
 </p>
 
-<!-- Footer Banner -->
+<!-- ==================== FOOTER (ANIMATED MOVING ICON BACKGROUND) ==================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:0a192f&height=100&section=footer" width="100%" />
+  <img src="./assets/bg-footer.svg" alt="Let's Build Something Smart Together" width="100%" />
 </p>
