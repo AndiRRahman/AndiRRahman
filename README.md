@@ -6,7 +6,7 @@
 <!-- Typing Animation & Live Profile Badges -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=720&lines=Bridging+Hardware+and+Software;Building+Smart+IoT+Systems+%26+Microcontrollers;Exploring+Edge+AI+%26+Machine+Learning;Crafting+Modern+Web+Applications+%26+Dashboards" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00D4FF&center=true&vCenter=true&width=900&lines=Bridging+Hardware+and+Software;Building+Smart+IoT+Systems+%26+Microcontrollers;Exploring+Edge+AI+%26+Machine+Learning;Crafting+Modern+Web+Applications+%26+Dashboards" alt="Typing SVG" />
   </a>
 </p>
 
