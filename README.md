@@ -1,20 +1,20 @@
-<!-- Banner Header -->
+<!-- Custom Futuristic Banner (Microcontroller, IoT, AI, Website) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Andi%20R.%20Rahman!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Microcontroller%20%7C%20IoT%20%7C%20AI%20%7C%20Web%20Developer&descAlignY=60&descSize=18" width="100%" />
+  <img src="./assets/banner.svg" alt="Andi R. Rahman - Microcontroller, IoT, AI, Website" width="100%" />
 </p>
 
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Bridging+Hardware+and+Software;Building+Smart+IoT+Systems+%26+Microcontrollers;Exploring+Edge+AI+%26+Machine+Learning;Crafting+Modern+Web+Applications+%26+Dashboards" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D4FF&center=true&vCenter=true&width=720&lines=Bridging+Hardware+and+Software;Building+Smart+IoT+Systems+%26+Microcontrollers;Exploring+Edge+AI+%26+Machine+Learning;Crafting+Modern+Web+Applications+%26+Dashboards" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- Profile Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AndiRRahman&label=Profile%20Views&color=00d4ff&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=AndiRRahman&label=Profile%20Views&color=00d4ff&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/AndiRRahman?tab=followers">
-    <img src="https://img.shields.io/github/followers/AndiRRahman?label=Followers&style=flat-square&color=2c5364" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/AndiRRahman?label=Followers&style=for-the-badge&color=8b5cf6" alt="Followers" />
   </a>
 </p>
 
@@ -39,7 +39,11 @@ I am a tech enthusiast and developer passionate about connecting the **physical 
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Tech Stack & Icon Wall
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=arduino,cpp,c,raspberrypi,python,tensorflow,pytorch,opencv,html,css,js,ts,react,nextjs,tailwind,nodejs,firebase,supabase,docker,git,linux,vscode&perline=11&theme=dark" alt="Tech Stack Icons" />
+</p>
 
 #### 🔌 Embedded Systems & IoT
 <p align="left">
@@ -73,15 +77,6 @@ I am a tech enthusiast and developer passionate about connecting the **physical 
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
 
-#### ☁️ Cloud, Database & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
 ---
 
 ### 🚀 Featured Projects
@@ -106,6 +101,10 @@ I am a tech enthusiast and developer passionate about connecting the **physical 
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AndiRRahman&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AndiRRahman&bg_color=0d1117&color=00d4ff&line=8b5cf6&point=00d4ff&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+</p>
+
 ---
 
 ### 🤝 Connect With Me
@@ -127,5 +126,5 @@ I am a tech enthusiast and developer passionate about connecting the **physical 
 
 <!-- Footer Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:0a192f&height=100&section=footer" width="100%" />
 </p>
