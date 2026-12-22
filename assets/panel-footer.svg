@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#060b0a"/>
@@ -9,7 +9,7 @@
       <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.92"/>
     </filter>
     <clipPath id="fullClip">
-      <rect width="1200" height="140"/>
+      <rect width="1200" height="150"/>
     </clipPath>
     <style>
       
@@ -21,7 +21,7 @@
   </defs>
 
   <g clip-path="url(#fullClip)">
-    <rect width="1200" height="140" fill="url(#bgGrad)"/>
+    <rect width="1200" height="150" fill="url(#bgGrad)"/>
 
     <!-- DENSE ANIMATED MOVING ICON FIELD (SMIL animateTransform) -->
     
@@ -88,11 +88,11 @@
     <!-- CARDLESS MODERN EDITORIAL TYPOGRAPHY -->
     <g filter="url(#textShadow)">
       
-    <g transform="translate(64, 0)">
-      <line x1="0" y1="24" x2="1072" y2="24" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1"/>
-      <text x="0" y="76" fill="#ffffff" font-size="28" font-weight="800" letter-spacing="1" class="f-display">ANDI R. RAHMAN</text>
-      <text x="0" y="108" fill="#cbd5e1" font-size="17" letter-spacing="2" class="f-mono">HARDWARE  ·  SERVER  ·  DATABASE  ·  WEB</text>
-      <text x="1072" y="84" text-anchor="end" fill="#10b981" font-size="17" font-weight="700" letter-spacing="2" class="f-mono">GITHUB.COM/ANDIRRAHMAN</text>
+    <g transform="translate(48, 22)">
+      <rect width="1104" height="106" rx="14" fill="#050a09" fill-opacity="0.86" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+      <text x="40" y="52" fill="#ffffff" font-size="26" font-weight="800" letter-spacing="1" class="f-display">ANDI R. RAHMAN</text>
+      <text x="40" y="82" fill="#94a3b8" font-size="16" letter-spacing="2" class="f-mono">HARDWARE  ·  SERVER  ·  DATABASE  ·  WEB</text>
+      <text x="1064" y="61" text-anchor="end" fill="#10b981" font-size="16.5" font-weight="700" letter-spacing="2" class="f-mono">GITHUB.COM/ANDIRRAHMAN</text>
     </g>
 
     </g>
