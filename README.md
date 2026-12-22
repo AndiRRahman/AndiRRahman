@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="./assets/panel-hero.svg?v=2" alt="Andi R. Rahman - Microcontroller, Server, Database, Website" width="100%" />
+  <img src="./assets/panel-hero.svg?v=3" alt="Andi R. Rahman - Microcontroller, Server, Database, Website" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/panel-about.svg?v=2" alt="Disciplines - Microcontroller, Server, Database, Website" width="100%" />
+  <img src="./assets/panel-about.svg?v=3" alt="Disciplines - Microcontroller, Server, Database, Website" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/panel-stack.svg?v=2" alt="Technical Stack" width="100%" />
+  <img src="./assets/panel-stack.svg?v=3" alt="Technical Stack" width="100%" />
 </p>
 
 <br/>
@@ -26,5 +26,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/panel-footer.svg?v=2" alt="Andi R. Rahman" width="100%" />
+  <img src="./assets/panel-footer.svg?v=3" alt="Andi R. Rahman" width="100%" />
 </p>
