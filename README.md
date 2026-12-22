@@ -1,12 +1,12 @@
-<!-- ==================== HERO SECTION (ANIMATED MICROCONTROLLER BACKGROUND) ==================== -->
+<!-- ==================== HERO SECTION (ANIMATED MICROCONTROLLER, SERVER & WEB BACKGROUND) ==================== -->
 <p align="center">
-  <img src="./assets/bg-hero.svg" alt="Andi R. Rahman - Microcontroller & Embedded Systems" width="100%" />
+  <img src="./assets/bg-hero.svg" alt="Andi R. Rahman - Microcontroller, Server & Website" width="100%" />
 </p>
 
 <!-- Typing Animation & Live Profile Badges -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=10B981&center=true&vCenter=true&width=920&lines=Microcontroller+%26+Embedded+Systems+Engineer;Writing+Clean+Firmware+in+Embedded+C+%26+C%2B%2B;Working+with+ESP32%2C+STM32%2C+Arduino+%26+ARM;Designing+Sensor+Systems+%26+Custom+PCB+Hardware" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=10B981&center=true&vCenter=true&width=920&lines=Microcontroller+%26+Embedded+Systems+Engineer;Building+Scalable+Backend+Servers+%26+APIs;Crafting+Modern+Websites+%26+Live+Dashboards;Connecting+Hardware%2C+Server+%26+Web+Seamlessly" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,18 +17,18 @@
   </a>
 </p>
 
-<!-- ==================== ABOUT & CORE FOCUS (ANIMATED MICROCONTROLLER BACKGROUND) ==================== -->
+<!-- ==================== ABOUT & CORE FOCUS (ANIMATED BACKGROUND) ==================== -->
 <p align="center">
-  <img src="./assets/bg-about.svg" alt="About Me - Microcontroller Focus Areas" width="100%" />
+  <img src="./assets/bg-about.svg" alt="About Me - Microcontroller, Server and Website" width="100%" />
 </p>
 
-<!-- ==================== MICROCONTROLLER STACK (ANIMATED MICROCONTROLLER BACKGROUND) ==================== -->
+<!-- ==================== TECH STACK (ANIMATED BACKGROUND) ==================== -->
 <p align="center">
-  <img src="./assets/bg-stack.svg" alt="Microcontroller Stack and Hardware Tools" width="100%" />
+  <img src="./assets/bg-stack.svg" alt="Microcontroller, Server and Website Stack" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,c,cpp,raspberrypi,python,cmake,linux,git,vscode&theme=dark" alt="Embedded Tech Icons" />
+  <img src="https://skillicons.dev/icons?i=arduino,c,cpp,linux,nginx,docker,nodejs,express,postgres,mysql,html,css,js,ts,react,nextjs,tailwind,git,vscode&perline=10&theme=dark" alt="Tech Stack Icons" />
 </p>
 
 <p align="center">
@@ -36,20 +36,22 @@
   <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
   <img src="https://img.shields.io/badge/PlatformIO-FF7F00?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO" />
-  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
-  <img src="https://img.shields.io/badge/FreeRTOS-10B981?style=for-the-badge&logo=arm&logoColor=white" alt="FreeRTOS" />
+  <img src="https://img.shields.io/badge/Linux%20Server-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Server" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
 </p>
 
 ---
 
-### 🔌 Featured Microcontroller Projects
+### 🚀 Featured Projects
 
-| Project | MCU Platform | Tech & Protocols | Description |
+| Project | Category | Tech Stack | Description |
 | :--- | :--- | :--- | :--- |
-| **[ESP32 Smart Sensor Node](https://github.com/AndiRRahman/repo-1)** | 🔌 ESP32 | C++, FreeRTOS, I2C, SPI | Real-time multi-sensor acquisition & automated relay controller. |
-| **[STM32 Motor & PID Driver](https://github.com/AndiRRahman/repo-2)** | ⚙️ STM32 | Embedded C, PWM, ADC, Timers | Precision DC/stepper motor speed control using hardware timers. |
-| **[Arduino Data Logger](https://github.com/AndiRRahman/repo-3)** | 📟 Arduino / AVR | C++, UART, SPI, SD Card | Low-power standalone environmental logger with RTC timestamps. |
-| **[Custom MCU Breakout PCB](https://github.com/AndiRRahman/repo-4)** | 🛠️ Hardware / PCB | KiCad, Power Regulator, GPIO | Compact custom PCB with USB-C, ESD protection, and sensor headers. |
+| **[ESP32 Smart Sensor Node](https://github.com/AndiRRahman/repo-1)** | 🔌 Microcontroller | ESP32, C++, FreeRTOS, MQTT | Real-time sensor acquisition & relay automation controller. |
+| **[Telemetry & API Server](https://github.com/AndiRRahman/repo-2)** | 🖥️ Server | Node.js, Nginx, Docker, PostgreSQL | High-availability backend server & MQTT/REST gateway for hardware. |
+| **[Hardware Web Dashboard](https://github.com/AndiRRahman/repo-3)** | 💻 Website | Next.js, TypeScript, Tailwind, WebSocket | Live web control panel & monitoring interface for connected devices. |
+| **[STM32 Motor & PCB Driver](https://github.com/AndiRRahman/repo-4)** | 🛠️ Embedded / PCB | STM32, Embedded C, PWM, KiCad | Custom PCB & precision motor control firmware using hardware timers. |
 
 ---
 
@@ -87,7 +89,7 @@
   </a>
 </p>
 
-<!-- ==================== FOOTER (ANIMATED MICROCONTROLLER BACKGROUND) ==================== -->
+<!-- ==================== FOOTER (ANIMATED MICROCONTROLLER, SERVER & WEB BACKGROUND) ==================== -->
 <p align="center">
-  <img src="./assets/bg-footer.svg" alt="Building Reliable Embedded Hardware" width="100%" />
+  <img src="./assets/bg-footer.svg" alt="From Silicon to Server and Website" width="100%" />
 </p>
